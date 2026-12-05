@@ -1,0 +1,1001 @@
+Skills,Interest,Experience_Level,CGPA,Career
+Java,QA,Expert,3.9,Automation Engineer
+Blockchain,QA,Expert,3.43,Automation Engineer
+Cloud Computing,Mobile Development,Beginner,3.86,iOS Developer
+Data Analysis,Robotics,Expert,2.39,Automation Engineer
+Game Development,Management,Advanced,2.75,Product Manager
+Networking,IoT,Beginner,2.2,IoT Engineer
+Database,Data Science,Intermediate,2.89,Data Analyst
+Python,DevOps,Intermediate,3.94,Infrastructure Engineer
+Cyber Security,Cloud,Beginner,3.53,DevOps Engineer
+Management,Mobile Development,Beginner,3.51,Android Developer
+Research,Database,Intermediate,2.36,Data Engineer
+Python,Research,Beginner,3.91,Lab Technician
+Web Development,Management,Beginner,3.79,Project Manager
+DevOps,Robotics,Expert,3.25,Automation Engineer
+Database,Data Science,Beginner,2.08,Data Scientist
+Blockchain,Software Development,Expert,2.82,Backend Developer
+C++,Database,Expert,2.49,Database Administrator
+Machine Learning,Database,Intermediate,3.68,Database Administrator
+Blockchain,DevOps,Intermediate,3.06,Infrastructure Engineer
+Mobile Development,Software Development,Expert,2.61,Frontend Developer
+AR/VR,Biotech,Advanced,3.42,Clinical Analyst
+QA,Mobile Development,Expert,3.69,iOS Developer
+Cloud Computing,Cloud,Beginner,2.35,DevOps Engineer
+Cyber Security,Biotech,Expert,3.44,Clinical Analyst
+QA,Design,Advanced,2.53,UI/UX Designer
+AR/VR,QA,Intermediate,2.82,Automation Engineer
+Game Development,AR/VR,Beginner,3.04,AR/VR Developer
+Networking,Networking,Expert,2.21,Systems Administrator
+Research,Cyber Security,Expert,2.53,Penetration Tester
+Research,Design,Beginner,3.18,Graphic Designer
+Cloud Computing,Mobile Development,Beginner,2.69,iOS Developer
+Blockchain,Management,Intermediate,3.32,Product Manager
+AR/VR,Data Science,Expert,2.8,Data Analyst
+DevOps,Blockchain,Beginner,3.85,Blockchain Developer
+DevOps,Cyber Security,Intermediate,2.47,Ethical Hacker
+QA,AI,Beginner,3.18,AI Engineer
+Data Analysis,Software Development,Expert,2.2,Frontend Developer
+Database,Biotech,Expert,2.09,Biotech Researcher
+DevOps,IoT,Advanced,3.08,Embedded Systems Engineer
+Data Analysis,AI,Beginner,3.18,AI Engineer
+Java,Blockchain,Advanced,2.99,Smart Contract Engineer
+Game Development,AR/VR,Advanced,3.35,AR/VR Developer
+Python,Cloud,Advanced,2.52,Site Reliability Engineer
+Networking,Analytics,Intermediate,3.03,Business Analyst
+Game Development,Blockchain,Advanced,2.82,Smart Contract Engineer
+C++,QA,Advanced,3.43,QA Tester
+Database,Database,Expert,2.53,Data Engineer
+Analytics,Robotics,Expert,2.38,Robotics Engineer
+Cyber Security,IoT,Beginner,3.97,IoT Engineer
+Game Development,Game Development,Advanced,3.74,3D Artist
+Blockchain,Robotics,Advanced,2.67,Robotics Engineer
+Mobile Development,Management,Beginner,3.21,Product Manager
+Analytics,AI,Expert,3.36,Research Scientist
+AR/VR,IoT,Expert,2.55,IoT Engineer
+DevOps,Game Development,Expert,2.13,Game Developer
+Java,AI,Advanced,3.86,ML Engineer
+Database,Cyber Security,Advanced,2.27,Ethical Hacker
+Blockchain,Biotech,Advanced,3.7,Clinical Analyst
+Blockchain,IoT,Intermediate,3.89,Embedded Systems Engineer
+AR/VR,QA,Expert,3.8,Automation Engineer
+Research,Data Science,Advanced,3.35,BI Developer
+Web Development,Game Development,Expert,3.65,3D Artist
+UI/UX,Analytics,Beginner,2.54,Analytics Consultant
+DevOps,Data Science,Advanced,3.38,Data Scientist
+Game Development,Data Science,Expert,2.29,Data Analyst
+Python,AR/VR,Intermediate,3.03,AR/VR Developer
+Mobile Development,Management,Advanced,2.94,Project Manager
+UI/UX,Networking,Intermediate,2.61,Systems Administrator
+Python,IoT,Advanced,3.66,Embedded Systems Engineer
+Java,QA,Beginner,2.8,Automation Engineer
+Python,AI,Beginner,3.9,ML Engineer
+Data Analysis,Research,Intermediate,3.96,Lab Technician
+Database,Database,Expert,3.24,Data Engineer
+Data Analysis,Analytics,Expert,2.04,Analytics Consultant
+Research,Research,Beginner,2.45,Research Assistant
+Database,Analytics,Intermediate,2.22,Analytics Consultant
+QA,Robotics,Intermediate,2.44,Robotics Engineer
+Cyber Security,IoT,Expert,3.77,IoT Engineer
+Python,Data Science,Advanced,2.01,Data Analyst
+Cyber Security,Design,Advanced,3.48,Product Designer
+Research,Analytics,Expert,3.58,Business Analyst
+Database,Management,Expert,2.97,Product Manager
+UI/UX,AI,Intermediate,2.05,ML Engineer
+Blockchain,Database,Expert,3.74,Database Administrator
+Networking,Analytics,Advanced,3.52,Analytics Consultant
+DevOps,IoT,Intermediate,2.61,Embedded Systems Engineer
+Cloud Computing,Management,Beginner,2.68,Product Manager
+Java,DevOps,Advanced,3.16,Infrastructure Engineer
+Java,Blockchain,Intermediate,2.24,Blockchain Developer
+Machine Learning,DevOps,Advanced,2.57,Infrastructure Engineer
+Blockchain,Research,Beginner,3.16,Research Assistant
+Research,DevOps,Intermediate,2.3,Infrastructure Engineer
+Research,Data Science,Advanced,3.89,BI Developer
+Python,Game Development,Beginner,3.84,3D Artist
+Cyber Security,Data Science,Intermediate,3.1,BI Developer
+Database,Blockchain,Expert,2.53,Blockchain Developer
+Database,Data Science,Expert,2.08,Data Analyst
+Networking,Cyber Security,Advanced,2.47,Penetration Tester
+DevOps,DevOps,Beginner,3.9,Infrastructure Engineer
+Analytics,Software Development,Expert,2.33,Software Engineer
+Web Development,Game Development,Intermediate,2.07,3D Artist
+Blockchain,Analytics,Intermediate,3.98,Business Analyst
+DevOps,IoT,Expert,2.0,IoT Engineer
+Cloud Computing,Robotics,Expert,3.14,Robotics Engineer
+QA,Design,Intermediate,2.57,Product Designer
+Research,Research,Expert,3.63,Research Assistant
+Java,Database,Advanced,3.44,Data Engineer
+Mobile Development,AR/VR,Advanced,3.66,3D Modeler
+DevOps,Design,Advanced,2.6,Graphic Designer
+DevOps,IoT,Beginner,2.4,IoT Engineer
+Networking,Analytics,Expert,2.58,Analytics Consultant
+C++,DevOps,Intermediate,2.88,Infrastructure Engineer
+Game Development,Robotics,Advanced,2.58,Robotics Engineer
+QA,Blockchain,Expert,2.88,Smart Contract Engineer
+Research,Blockchain,Advanced,3.78,Smart Contract Engineer
+AR/VR,Blockchain,Advanced,3.34,Smart Contract Engineer
+Management,Analytics,Expert,3.13,Analytics Consultant
+Research,Cyber Security,Advanced,3.4,Ethical Hacker
+Cyber Security,Software Development,Advanced,2.11,Backend Developer
+Management,Blockchain,Intermediate,2.52,Blockchain Developer
+Cloud Computing,Design,Beginner,3.1,Product Designer
+Networking,Data Science,Expert,2.73,Data Scientist
+Cyber Security,Cyber Security,Expert,3.22,Ethical Hacker
+Mobile Development,DevOps,Beginner,2.42,Infrastructure Engineer
+Web Development,IoT,Expert,3.39,IoT Engineer
+Blockchain,Analytics,Expert,3.88,Analytics Consultant
+Management,Database,Beginner,2.97,Data Engineer
+AR/VR,Game Development,Advanced,2.47,3D Artist
+DevOps,Biotech,Beginner,2.48,Clinical Analyst
+Game Development,Game Development,Beginner,2.7,3D Artist
+Mobile Development,Game Development,Beginner,3.39,Game Developer
+Data Analysis,Biotech,Intermediate,2.79,Biotech Researcher
+Analytics,AI,Intermediate,2.5,AI Engineer
+Cloud Computing,Cyber Security,Intermediate,2.37,Ethical Hacker
+Game Development,AR/VR,Beginner,2.22,AR/VR Developer
+Java,AI,Intermediate,2.42,ML Engineer
+C++,Management,Intermediate,3.91,Project Manager
+Cyber Security,IoT,Expert,3.95,Embedded Systems Engineer
+Python,Data Science,Expert,2.87,BI Developer
+Machine Learning,IoT,Expert,2.49,IoT Engineer
+Data Analysis,Cloud,Intermediate,2.54,DevOps Engineer
+Database,DevOps,Expert,2.58,Infrastructure Engineer
+Java,Game Development,Expert,3.62,Game Developer
+Mobile Development,Data Science,Intermediate,2.2,Data Analyst
+Management,Data Science,Intermediate,2.87,Data Scientist
+C++,Software Development,Beginner,2.74,Full Stack Developer
+Machine Learning,Design,Advanced,3.93,Graphic Designer
+Data Analysis,Cloud,Intermediate,3.32,DevOps Engineer
+Networking,Analytics,Beginner,2.05,Analytics Consultant
+UI/UX,Networking,Expert,2.37,Network Engineer
+Game Development,Data Science,Intermediate,2.9,Data Analyst
+Cyber Security,Mobile Development,Advanced,2.9,Android Developer
+DevOps,Game Development,Expert,3.09,Game Developer
+Cloud Computing,AI,Intermediate,3.1,ML Engineer
+UI/UX,QA,Expert,2.8,Automation Engineer
+AR/VR,Networking,Intermediate,3.82,Systems Administrator
+Networking,Analytics,Intermediate,3.92,Business Analyst
+DevOps,Biotech,Expert,2.27,Clinical Analyst
+Python,Management,Expert,3.3,Product Manager
+Cyber Security,AI,Expert,3.38,ML Engineer
+Game Development,IoT,Beginner,3.57,IoT Engineer
+QA,DevOps,Advanced,3.68,Infrastructure Engineer
+Networking,Data Science,Advanced,2.58,Data Scientist
+Web Development,Game Development,Intermediate,3.32,Game Developer
+Cyber Security,Robotics,Intermediate,2.04,Robotics Engineer
+Data Analysis,Blockchain,Intermediate,2.4,Blockchain Developer
+Management,Game Development,Intermediate,2.46,3D Artist
+Game Development,DevOps,Expert,3.51,Infrastructure Engineer
+Python,Database,Expert,3.85,Database Administrator
+C++,Game Development,Beginner,2.42,3D Artist
+Database,Research,Intermediate,3.61,Research Assistant
+DevOps,IoT,Intermediate,3.62,Embedded Systems Engineer
+Analytics,Networking,Intermediate,3.54,Systems Administrator
+AR/VR,DevOps,Intermediate,2.19,DevOps Engineer
+Mobile Development,AI,Intermediate,2.27,Research Scientist
+UI/UX,Database,Advanced,2.5,Database Administrator
+Analytics,Software Development,Advanced,3.25,Frontend Developer
+Analytics,QA,Beginner,2.74,QA Tester
+Data Analysis,Software Development,Intermediate,2.3,Full Stack Developer
+Cyber Security,Mobile Development,Beginner,2.87,iOS Developer
+Database,Research,Intermediate,3.22,Research Assistant
+Cyber Security,QA,Expert,3.71,QA Tester
+Web Development,Management,Advanced,3.18,Product Manager
+AR/VR,Game Development,Advanced,2.16,Game Developer
+Research,Research,Intermediate,2.73,Lab Technician
+AR/VR,Biotech,Advanced,2.19,Biotech Researcher
+QA,QA,Advanced,2.56,QA Tester
+AR/VR,DevOps,Intermediate,3.7,DevOps Engineer
+Java,Cloud,Intermediate,3.7,Site Reliability Engineer
+Web Development,IoT,Expert,2.56,IoT Engineer
+Research,Mobile Development,Advanced,2.89,iOS Developer
+Machine Learning,AR/VR,Intermediate,2.48,AR/VR Developer
+Research,Blockchain,Intermediate,3.86,Smart Contract Engineer
+AR/VR,AR/VR,Beginner,2.62,3D Modeler
+Networking,Database,Expert,3.86,Database Administrator
+Analytics,Data Science,Intermediate,2.07,BI Developer
+Game Development,Software Development,Expert,2.47,Backend Developer
+Research,Management,Intermediate,2.38,Project Manager
+Cloud Computing,Blockchain,Expert,2.98,Blockchain Developer
+AR/VR,Robotics,Advanced,2.74,Automation Engineer
+DevOps,Robotics,Advanced,3.64,Automation Engineer
+DevOps,QA,Beginner,2.36,QA Tester
+Analytics,DevOps,Expert,3.44,DevOps Engineer
+Blockchain,Research,Intermediate,2.01,Lab Technician
+Cloud Computing,Management,Advanced,2.49,Project Manager
+Database,Biotech,Expert,2.14,Biotech Researcher
+Mobile Development,Design,Advanced,3.94,Product Designer
+DevOps,Design,Expert,2.13,UI/UX Designer
+Mobile Development,AI,Advanced,2.45,ML Engineer
+UI/UX,Networking,Expert,3.27,Systems Administrator
+Analytics,Game Development,Advanced,2.79,Game Developer
+DevOps,Robotics,Advanced,3.85,Automation Engineer
+C++,Design,Expert,2.63,Product Designer
+Machine Learning,Game Development,Beginner,2.92,Game Developer
+Cyber Security,IoT,Expert,2.73,IoT Engineer
+Machine Learning,Research,Expert,2.36,Research Assistant
+Python,IoT,Beginner,3.26,IoT Engineer
+Mobile Development,Analytics,Intermediate,3.38,Business Analyst
+Cloud Computing,Research,Beginner,2.9,Lab Technician
+QA,Analytics,Expert,2.73,Analytics Consultant
+Research,Biotech,Beginner,3.45,Clinical Analyst
+DevOps,Database,Beginner,2.29,Database Administrator
+Java,Game Development,Beginner,3.41,3D Artist
+Management,Robotics,Beginner,2.97,Automation Engineer
+Game Development,Software Development,Intermediate,3.22,Frontend Developer
+Management,IoT,Expert,3.87,IoT Engineer
+Data Analysis,Management,Intermediate,3.49,Product Manager
+DevOps,Management,Advanced,3.53,Product Manager
+Game Development,IoT,Beginner,3.56,Embedded Systems Engineer
+Java,AI,Expert,3.83,ML Engineer
+Java,AI,Expert,3.99,ML Engineer
+Mobile Development,Cloud,Intermediate,2.77,DevOps Engineer
+Networking,Biotech,Expert,2.93,Clinical Analyst
+Web Development,Software Development,Intermediate,3.76,Full Stack Developer
+Web Development,Management,Intermediate,3.32,Project Manager
+QA,Data Science,Beginner,3.13,Data Analyst
+Cloud Computing,Database,Beginner,2.92,Data Engineer
+Cloud Computing,Data Science,Beginner,3.37,Data Scientist
+Java,Blockchain,Advanced,2.16,Smart Contract Engineer
+Data Analysis,Biotech,Expert,2.31,Biotech Researcher
+Cloud Computing,Database,Advanced,2.9,Database Administrator
+DevOps,Mobile Development,Expert,2.7,Android Developer
+Web Development,Robotics,Beginner,2.5,Automation Engineer
+UI/UX,Data Science,Advanced,2.84,Data Analyst
+Java,Biotech,Intermediate,2.53,Clinical Analyst
+Python,QA,Advanced,2.19,QA Tester
+Mobile Development,Database,Intermediate,2.29,Data Engineer
+AR/VR,Cyber Security,Intermediate,2.25,Penetration Tester
+Web Development,Software Development,Intermediate,3.42,Backend Developer
+Management,IoT,Intermediate,2.69,IoT Engineer
+Blockchain,Cloud,Expert,2.74,Site Reliability Engineer
+Analytics,Management,Expert,3.63,Project Manager
+Python,Analytics,Advanced,2.73,Analytics Consultant
+Data Analysis,Design,Beginner,3.33,Graphic Designer
+UI/UX,Mobile Development,Expert,3.11,iOS Developer
+Web Development,Design,Intermediate,3.57,UI/UX Designer
+Research,Research,Expert,2.2,Lab Technician
+Management,Data Science,Beginner,3.19,Data Analyst
+Research,Cloud,Intermediate,3.97,DevOps Engineer
+Cyber Security,Mobile Development,Intermediate,2.59,Android Developer
+Data Analysis,Research,Intermediate,3.39,Research Assistant
+AR/VR,Design,Advanced,2.47,UI/UX Designer
+Data Analysis,DevOps,Advanced,3.77,DevOps Engineer
+Mobile Development,Game Development,Beginner,2.38,Game Developer
+AR/VR,Mobile Development,Intermediate,3.73,Android Developer
+Database,Biotech,Expert,3.56,Biotech Researcher
+Java,Networking,Beginner,2.54,Systems Administrator
+QA,QA,Advanced,2.23,QA Tester
+Analytics,Cyber Security,Expert,2.74,Ethical Hacker
+UI/UX,Design,Intermediate,3.0,UI/UX Designer
+Database,Robotics,Intermediate,3.47,Automation Engineer
+Mobile Development,Robotics,Intermediate,3.93,Automation Engineer
+Web Development,Networking,Beginner,2.89,Systems Administrator
+UI/UX,AI,Beginner,3.08,Research Scientist
+UI/UX,Networking,Intermediate,2.94,Network Engineer
+Networking,Software Development,Beginner,2.35,Software Engineer
+Analytics,Database,Advanced,3.53,Database Administrator
+Game Development,Analytics,Expert,3.41,Business Analyst
+Networking,Software Development,Advanced,3.99,Backend Developer
+Mobile Development,Cyber Security,Beginner,2.52,Security Analyst
+Research,Design,Beginner,3.37,Graphic Designer
+Management,AR/VR,Intermediate,2.34,AR/VR Developer
+Web Development,Analytics,Beginner,3.74,Analytics Consultant
+Python,AR/VR,Advanced,3.51,3D Modeler
+C++,Game Development,Intermediate,2.65,Game Developer
+Analytics,Cyber Security,Advanced,3.62,Penetration Tester
+Game Development,Cyber Security,Beginner,2.56,Ethical Hacker
+Java,Mobile Development,Advanced,3.82,iOS Developer
+QA,Mobile Development,Intermediate,3.19,Android Developer
+QA,Networking,Expert,2.58,Network Engineer
+Networking,Data Science,Advanced,2.03,BI Developer
+Blockchain,Design,Advanced,2.48,Product Designer
+Blockchain,Data Science,Expert,3.46,Data Scientist
+Database,Mobile Development,Advanced,3.24,iOS Developer
+Data Analysis,Database,Intermediate,3.44,Database Administrator
+Web Development,Biotech,Beginner,2.68,Biotech Researcher
+Game Development,Data Science,Intermediate,2.14,Data Analyst
+Cyber Security,Database,Intermediate,2.95,Database Administrator
+Web Development,Mobile Development,Expert,2.61,iOS Developer
+Analytics,Software Development,Beginner,2.64,Full Stack Developer
+Database,Mobile Development,Beginner,3.51,iOS Developer
+Web Development,Blockchain,Intermediate,3.17,Smart Contract Engineer
+Machine Learning,Mobile Development,Expert,2.39,iOS Developer
+Python,Cloud,Beginner,2.22,DevOps Engineer
+Management,Robotics,Expert,3.59,Automation Engineer
+Game Development,DevOps,Beginner,2.8,Infrastructure Engineer
+Management,Software Development,Intermediate,4.0,Full Stack Developer
+Cyber Security,Research,Expert,2.93,Lab Technician
+Python,Biotech,Advanced,2.13,Biotech Researcher
+DevOps,Analytics,Advanced,3.36,Business Analyst
+QA,Software Development,Beginner,2.21,Full Stack Developer
+DevOps,Software Development,Intermediate,2.78,Software Engineer
+AR/VR,QA,Beginner,2.47,Automation Engineer
+Cloud Computing,Blockchain,Expert,2.02,Blockchain Developer
+Data Analysis,QA,Advanced,3.1,Automation Engineer
+Machine Learning,Cloud,Intermediate,3.05,DevOps Engineer
+Networking,Design,Expert,2.07,UI/UX Designer
+Machine Learning,AR/VR,Intermediate,2.58,3D Modeler
+Machine Learning,Data Science,Advanced,3.39,Data Scientist
+QA,Networking,Beginner,3.9,Network Engineer
+Machine Learning,Biotech,Beginner,3.41,Biotech Researcher
+Analytics,DevOps,Intermediate,3.2,DevOps Engineer
+Networking,Biotech,Expert,3.75,Clinical Analyst
+Machine Learning,Analytics,Advanced,2.81,Business Analyst
+Java,Cyber Security,Beginner,2.38,Penetration Tester
+Cloud Computing,Database,Intermediate,2.85,Database Administrator
+Blockchain,Robotics,Advanced,2.66,Robotics Engineer
+C++,Research,Expert,3.52,Lab Technician
+Cloud Computing,Cloud,Advanced,2.51,DevOps Engineer
+C++,Software Development,Advanced,3.39,Full Stack Developer
+QA,Analytics,Advanced,2.23,Analytics Consultant
+C++,Database,Advanced,3.63,Database Administrator
+DevOps,Networking,Expert,3.81,Systems Administrator
+AR/VR,Robotics,Advanced,3.94,Automation Engineer
+DevOps,QA,Advanced,3.22,Automation Engineer
+Web Development,Networking,Beginner,3.24,Network Engineer
+Mobile Development,Data Science,Expert,3.19,Data Scientist
+QA,Robotics,Advanced,2.19,Robotics Engineer
+UI/UX,Software Development,Expert,2.11,Full Stack Developer
+Mobile Development,QA,Expert,3.97,Automation Engineer
+Game Development,AI,Expert,2.36,AI Engineer
+DevOps,QA,Intermediate,2.67,Automation Engineer
+AR/VR,Mobile Development,Intermediate,3.21,iOS Developer
+DevOps,QA,Beginner,2.81,Automation Engineer
+Database,Design,Advanced,3.26,Product Designer
+Database,DevOps,Expert,2.8,Infrastructure Engineer
+AR/VR,Analytics,Intermediate,2.41,Business Analyst
+Mobile Development,QA,Beginner,3.5,Automation Engineer
+Mobile Development,Blockchain,Intermediate,3.93,Blockchain Developer
+QA,Mobile Development,Expert,2.95,Android Developer
+C++,Networking,Advanced,3.77,Systems Administrator
+Research,Design,Beginner,3.21,Product Designer
+QA,AR/VR,Advanced,2.81,3D Modeler
+Machine Learning,Cyber Security,Expert,2.39,Ethical Hacker
+Networking,Game Development,Beginner,2.96,Game Developer
+Management,AI,Expert,2.21,AI Engineer
+Blockchain,Cyber Security,Beginner,3.05,Ethical Hacker
+Cloud Computing,Design,Intermediate,2.28,UI/UX Designer
+Networking,Game Development,Expert,3.95,3D Artist
+AR/VR,Management,Intermediate,2.47,Project Manager
+QA,Research,Advanced,3.49,Research Assistant
+Python,AI,Beginner,3.72,Research Scientist
+QA,Management,Beginner,2.84,Project Manager
+Research,Networking,Expert,3.45,Network Engineer
+Database,Mobile Development,Beginner,3.68,Android Developer
+Cloud Computing,Robotics,Expert,3.48,Robotics Engineer
+Web Development,Data Science,Intermediate,3.14,Data Scientist
+Blockchain,Cyber Security,Expert,3.94,Ethical Hacker
+Analytics,AI,Intermediate,2.84,Research Scientist
+Cyber Security,DevOps,Advanced,3.77,DevOps Engineer
+Cyber Security,AR/VR,Expert,2.79,AR/VR Developer
+Analytics,DevOps,Advanced,2.82,Infrastructure Engineer
+Networking,Research,Advanced,2.25,Research Assistant
+Machine Learning,QA,Expert,3.76,Automation Engineer
+QA,Database,Intermediate,3.83,Database Administrator
+AR/VR,Management,Advanced,3.67,Product Manager
+Analytics,AR/VR,Intermediate,2.12,3D Modeler
+Mobile Development,AR/VR,Advanced,2.29,AR/VR Developer
+Python,Analytics,Beginner,2.84,Business Analyst
+Python,Data Science,Intermediate,3.03,Data Scientist
+Data Analysis,Mobile Development,Expert,3.7,iOS Developer
+Database,Networking,Intermediate,2.53,Network Engineer
+Cloud Computing,DevOps,Beginner,2.81,DevOps Engineer
+Blockchain,DevOps,Advanced,2.64,DevOps Engineer
+Python,Cyber Security,Advanced,3.87,Ethical Hacker
+C++,Research,Expert,3.96,Lab Technician
+UI/UX,Design,Beginner,3.77,Graphic Designer
+AR/VR,Management,Intermediate,3.61,Project Manager
+Python,DevOps,Advanced,3.04,DevOps Engineer
+DevOps,Networking,Intermediate,2.26,Systems Administrator
+Mobile Development,Management,Beginner,2.78,Project Manager
+UI/UX,Robotics,Beginner,3.28,Robotics Engineer
+Blockchain,Database,Advanced,3.5,Database Administrator
+Java,Software Development,Intermediate,3.99,Software Engineer
+Python,Management,Beginner,2.6,Product Manager
+Cloud Computing,Mobile Development,Expert,3.37,Android Developer
+Research,Mobile Development,Advanced,2.7,iOS Developer
+Java,IoT,Beginner,3.16,IoT Engineer
+Web Development,Database,Intermediate,2.9,Database Administrator
+Data Analysis,Networking,Advanced,3.12,Network Engineer
+Networking,Software Development,Expert,2.57,Full Stack Developer
+QA,AR/VR,Intermediate,3.61,3D Modeler
+Game Development,Game Development,Advanced,3.78,Game Developer
+Web Development,Database,Beginner,3.45,Database Administrator
+DevOps,Research,Expert,2.21,Lab Technician
+Web Development,Cloud,Advanced,2.32,Site Reliability Engineer
+Mobile Development,Analytics,Advanced,2.23,Business Analyst
+Cloud Computing,Database,Expert,2.76,Database Administrator
+QA,Software Development,Expert,3.63,Software Engineer
+Research,Cyber Security,Expert,2.0,Security Analyst
+Networking,Research,Intermediate,3.63,Lab Technician
+Machine Learning,Management,Intermediate,3.84,Project Manager
+DevOps,Cloud,Intermediate,3.1,Site Reliability Engineer
+Game Development,Software Development,Advanced,2.99,Software Engineer
+UI/UX,Networking,Intermediate,3.18,Network Engineer
+Analytics,AR/VR,Intermediate,2.82,3D Modeler
+Database,Robotics,Expert,2.83,Robotics Engineer
+Database,Cyber Security,Advanced,3.32,Penetration Tester
+Data Analysis,Management,Intermediate,3.6,Product Manager
+AR/VR,DevOps,Beginner,2.85,Infrastructure Engineer
+Machine Learning,Biotech,Beginner,2.34,Biotech Researcher
+Web Development,Research,Expert,3.93,Lab Technician
+Analytics,Cloud,Advanced,3.07,Site Reliability Engineer
+DevOps,Software Development,Advanced,3.42,Full Stack Developer
+QA,Networking,Expert,2.38,Systems Administrator
+UI/UX,Game Development,Expert,2.95,3D Artist
+Cyber Security,Data Science,Advanced,2.39,BI Developer
+C++,Game Development,Advanced,2.29,3D Artist
+Data Analysis,QA,Beginner,2.72,Automation Engineer
+Machine Learning,AI,Advanced,2.2,ML Engineer
+Research,Database,Intermediate,3.48,Data Engineer
+C++,Analytics,Beginner,3.02,Analytics Consultant
+Java,Blockchain,Expert,3.19,Smart Contract Engineer
+QA,Analytics,Advanced,3.25,Business Analyst
+DevOps,AI,Intermediate,2.4,AI Engineer
+Game Development,AR/VR,Expert,3.43,3D Modeler
+Networking,Cyber Security,Expert,3.83,Penetration Tester
+AR/VR,QA,Expert,3.0,Automation Engineer
+AR/VR,Mobile Development,Intermediate,3.55,iOS Developer
+Networking,DevOps,Advanced,3.93,DevOps Engineer
+Analytics,Biotech,Intermediate,2.13,Biotech Researcher
+Cyber Security,Database,Beginner,2.21,Data Engineer
+Management,DevOps,Expert,3.86,DevOps Engineer
+Web Development,Database,Advanced,3.57,Database Administrator
+Web Development,QA,Expert,3.69,Automation Engineer
+Cyber Security,Mobile Development,Expert,3.91,iOS Developer
+Python,AR/VR,Intermediate,2.21,3D Modeler
+Blockchain,Data Science,Advanced,2.39,Data Scientist
+DevOps,Game Development,Advanced,3.27,Game Developer
+Mobile Development,Biotech,Expert,2.67,Clinical Analyst
+Web Development,Data Science,Expert,3.95,Data Analyst
+Blockchain,Networking,Advanced,2.19,Systems Administrator
+AR/VR,Database,Advanced,2.34,Database Administrator
+Analytics,Analytics,Expert,2.05,Business Analyst
+Web Development,Robotics,Advanced,2.43,Automation Engineer
+Database,Design,Expert,3.3,Graphic Designer
+Web Development,AR/VR,Intermediate,3.42,AR/VR Developer
+C++,Cyber Security,Expert,2.96,Penetration Tester
+Game Development,Cyber Security,Advanced,3.28,Security Analyst
+Blockchain,DevOps,Intermediate,3.3,Infrastructure Engineer
+UI/UX,Management,Expert,3.5,Project Manager
+Cyber Security,Design,Intermediate,2.86,Product Designer
+Blockchain,Networking,Intermediate,2.47,Network Engineer
+Analytics,Management,Intermediate,3.29,Project Manager
+AR/VR,DevOps,Expert,2.04,Infrastructure Engineer
+Research,Biotech,Advanced,3.16,Clinical Analyst
+Web Development,DevOps,Intermediate,2.67,Infrastructure Engineer
+Cyber Security,Blockchain,Advanced,3.72,Smart Contract Engineer
+UI/UX,Design,Advanced,3.71,Product Designer
+AR/VR,Mobile Development,Expert,2.85,iOS Developer
+Game Development,AR/VR,Beginner,3.72,3D Modeler
+Networking,Research,Beginner,3.76,Research Assistant
+Data Analysis,IoT,Intermediate,3.2,Embedded Systems Engineer
+Java,AR/VR,Expert,2.68,AR/VR Developer
+DevOps,DevOps,Intermediate,2.45,DevOps Engineer
+UI/UX,Management,Intermediate,3.57,Product Manager
+Web Development,Data Science,Beginner,3.51,Data Analyst
+QA,Management,Intermediate,2.55,Project Manager
+DevOps,Cloud,Intermediate,2.88,Cloud Engineer
+Mobile Development,Design,Intermediate,2.17,Product Designer
+QA,Blockchain,Advanced,3.71,Smart Contract Engineer
+Database,Robotics,Expert,3.62,Automation Engineer
+Research,Database,Intermediate,3.72,Database Administrator
+Machine Learning,DevOps,Beginner,2.63,Infrastructure Engineer
+Management,Game Development,Intermediate,3.73,3D Artist
+QA,Analytics,Beginner,3.4,Business Analyst
+Game Development,Database,Advanced,2.54,Data Engineer
+Game Development,Cloud,Intermediate,3.46,Cloud Engineer
+Research,DevOps,Beginner,2.84,Infrastructure Engineer
+Networking,Networking,Advanced,3.19,Network Engineer
+Database,Management,Beginner,3.05,Project Manager
+Machine Learning,Biotech,Advanced,4.0,Biotech Researcher
+Python,Database,Intermediate,3.24,Data Engineer
+Java,Design,Intermediate,3.17,Product Designer
+Cloud Computing,Blockchain,Intermediate,2.55,Smart Contract Engineer
+Research,Biotech,Expert,2.68,Clinical Analyst
+UI/UX,QA,Advanced,3.02,QA Tester
+Research,Software Development,Beginner,3.21,Software Engineer
+Networking,Blockchain,Beginner,2.67,Smart Contract Engineer
+C++,Software Development,Advanced,3.51,Full Stack Developer
+Java,IoT,Beginner,3.62,Embedded Systems Engineer
+Game Development,Management,Expert,2.01,Product Manager
+Machine Learning,Biotech,Advanced,2.32,Clinical Analyst
+Game Development,Database,Beginner,2.29,Database Administrator
+Java,Database,Advanced,3.85,Data Engineer
+Research,Cyber Security,Intermediate,3.83,Penetration Tester
+Web Development,AI,Advanced,3.65,Research Scientist
+AR/VR,Data Science,Intermediate,3.08,Data Scientist
+Machine Learning,QA,Advanced,2.17,Automation Engineer
+Java,AI,Intermediate,3.95,Research Scientist
+Mobile Development,Robotics,Intermediate,2.43,Automation Engineer
+Networking,Biotech,Beginner,3.81,Clinical Analyst
+Analytics,AI,Intermediate,2.29,Research Scientist
+Database,QA,Beginner,3.88,Automation Engineer
+Web Development,IoT,Advanced,2.73,Embedded Systems Engineer
+Analytics,AR/VR,Expert,2.16,3D Modeler
+C++,Blockchain,Expert,3.74,Smart Contract Engineer
+C++,Data Science,Expert,2.67,Data Analyst
+Python,Cyber Security,Beginner,2.46,Security Analyst
+Java,Networking,Expert,3.41,Systems Administrator
+Blockchain,Database,Expert,2.48,Data Engineer
+Web Development,IoT,Intermediate,2.0,IoT Engineer
+Analytics,QA,Expert,3.16,QA Tester
+C++,Research,Beginner,3.48,Lab Technician
+Web Development,Management,Advanced,3.86,Project Manager
+QA,Management,Beginner,3.06,Product Manager
+Game Development,Blockchain,Intermediate,3.17,Blockchain Developer
+Networking,Research,Beginner,2.85,Lab Technician
+Management,Database,Advanced,3.49,Data Engineer
+Analytics,Blockchain,Advanced,3.87,Smart Contract Engineer
+Cloud Computing,Biotech,Intermediate,2.28,Clinical Analyst
+Cloud Computing,Cloud,Intermediate,3.42,DevOps Engineer
+Machine Learning,AI,Advanced,3.56,Research Scientist
+Analytics,Networking,Intermediate,2.11,Systems Administrator
+Blockchain,Biotech,Expert,3.11,Clinical Analyst
+Python,Cloud,Intermediate,2.76,DevOps Engineer
+DevOps,IoT,Advanced,2.05,IoT Engineer
+Management,AI,Expert,3.82,ML Engineer
+Machine Learning,Mobile Development,Beginner,3.49,Android Developer
+Data Analysis,IoT,Expert,3.53,Embedded Systems Engineer
+DevOps,Software Development,Expert,3.37,Frontend Developer
+Java,Robotics,Beginner,2.46,Automation Engineer
+UI/UX,AR/VR,Expert,3.24,3D Modeler
+Machine Learning,Software Development,Advanced,3.72,Software Engineer
+UI/UX,Blockchain,Advanced,3.26,Blockchain Developer
+Web Development,Research,Expert,2.46,Research Assistant
+Machine Learning,AR/VR,Advanced,2.24,3D Modeler
+DevOps,Database,Intermediate,2.56,Data Engineer
+QA,Management,Beginner,3.85,Product Manager
+AR/VR,Management,Beginner,2.62,Product Manager
+Java,Design,Advanced,3.29,Product Designer
+Machine Learning,AI,Expert,2.01,AI Engineer
+Data Analysis,Cyber Security,Expert,3.42,Penetration Tester
+Management,Management,Beginner,2.23,Product Manager
+C++,IoT,Advanced,3.62,IoT Engineer
+UI/UX,Cyber Security,Intermediate,2.25,Ethical Hacker
+Research,QA,Expert,3.95,Automation Engineer
+Analytics,Mobile Development,Advanced,2.91,iOS Developer
+Analytics,Data Science,Beginner,2.31,BI Developer
+Analytics,Networking,Intermediate,2.75,Systems Administrator
+Blockchain,IoT,Expert,2.39,Embedded Systems Engineer
+Networking,Software Development,Expert,3.32,Software Engineer
+QA,Robotics,Advanced,3.14,Robotics Engineer
+Data Analysis,Robotics,Beginner,2.08,Automation Engineer
+Cyber Security,Game Development,Expert,3.81,Game Developer
+Machine Learning,AI,Advanced,3.71,Research Scientist
+Blockchain,Design,Advanced,2.82,Graphic Designer
+QA,DevOps,Advanced,2.25,Infrastructure Engineer
+Networking,Biotech,Advanced,2.42,Biotech Researcher
+Data Analysis,Management,Beginner,3.69,Product Manager
+Database,Data Science,Beginner,2.15,BI Developer
+Research,Software Development,Advanced,2.16,Frontend Developer
+AR/VR,QA,Expert,3.39,QA Tester
+Python,AI,Advanced,3.9,ML Engineer
+Java,Mobile Development,Beginner,2.47,iOS Developer
+Machine Learning,Design,Intermediate,2.12,Graphic Designer
+Networking,Design,Beginner,3.0,Graphic Designer
+Research,QA,Intermediate,3.92,Automation Engineer
+Game Development,Management,Advanced,3.42,Project Manager
+Machine Learning,QA,Beginner,2.72,QA Tester
+AR/VR,AR/VR,Intermediate,3.67,AR/VR Developer
+Blockchain,AI,Advanced,2.01,Research Scientist
+Research,Robotics,Advanced,2.18,Automation Engineer
+DevOps,AI,Advanced,3.87,Research Scientist
+Analytics,Cyber Security,Advanced,2.23,Ethical Hacker
+C++,Mobile Development,Intermediate,2.37,Android Developer
+C++,Mobile Development,Intermediate,2.57,Android Developer
+Machine Learning,Software Development,Intermediate,3.81,Software Engineer
+Java,Game Development,Beginner,2.86,Game Developer
+DevOps,Management,Intermediate,3.09,Project Manager
+C++,Analytics,Intermediate,2.7,Business Analyst
+Analytics,Analytics,Intermediate,3.33,Analytics Consultant
+Python,QA,Advanced,2.57,Automation Engineer
+AR/VR,Management,Intermediate,3.62,Project Manager
+Game Development,Robotics,Advanced,2.23,Robotics Engineer
+Cyber Security,Biotech,Expert,3.71,Biotech Researcher
+Mobile Development,Robotics,Beginner,3.32,Automation Engineer
+Python,Networking,Expert,2.64,Systems Administrator
+Mobile Development,Cyber Security,Advanced,3.46,Ethical Hacker
+QA,DevOps,Expert,2.88,DevOps Engineer
+DevOps,AI,Expert,2.32,AI Engineer
+Web Development,Management,Advanced,3.66,Project Manager
+Java,Research,Beginner,3.6,Lab Technician
+Game Development,Data Science,Expert,2.98,Data Scientist
+Java,DevOps,Advanced,3.27,DevOps Engineer
+Blockchain,QA,Intermediate,2.24,QA Tester
+Management,Networking,Advanced,2.56,Network Engineer
+Web Development,Design,Intermediate,3.28,Graphic Designer
+Networking,Cyber Security,Intermediate,2.2,Penetration Tester
+Web Development,Management,Beginner,3.18,Product Manager
+Database,Mobile Development,Advanced,2.34,Android Developer
+Database,Software Development,Intermediate,3.45,Frontend Developer
+Blockchain,Mobile Development,Beginner,3.12,iOS Developer
+Mobile Development,Cyber Security,Advanced,3.78,Ethical Hacker
+Mobile Development,Blockchain,Advanced,2.63,Blockchain Developer
+Database,Robotics,Expert,2.19,Automation Engineer
+Research,Analytics,Expert,2.69,Analytics Consultant
+AR/VR,Data Science,Advanced,2.06,Data Scientist
+Database,Management,Advanced,2.91,Project Manager
+QA,AR/VR,Intermediate,3.73,3D Modeler
+Game Development,Blockchain,Beginner,3.73,Blockchain Developer
+Research,Cyber Security,Advanced,3.96,Ethical Hacker
+Cloud Computing,Data Science,Expert,3.48,Data Analyst
+Cyber Security,Design,Beginner,2.36,UI/UX Designer
+C++,Management,Expert,3.38,Project Manager
+Blockchain,Cyber Security,Intermediate,2.04,Security Analyst
+UI/UX,Data Science,Intermediate,2.93,BI Developer
+Mobile Development,Game Development,Advanced,2.88,3D Artist
+Mobile Development,Biotech,Expert,3.8,Clinical Analyst
+AR/VR,Cloud,Beginner,2.21,Cloud Engineer
+QA,Software Development,Beginner,3.76,Full Stack Developer
+UI/UX,Software Development,Beginner,2.25,Full Stack Developer
+Cloud Computing,Game Development,Beginner,3.5,Game Developer
+Python,Data Science,Expert,3.22,BI Developer
+Management,Cloud,Beginner,2.72,Cloud Engineer
+Data Analysis,Mobile Development,Beginner,2.45,Android Developer
+Analytics,Biotech,Advanced,2.63,Clinical Analyst
+AR/VR,AR/VR,Advanced,2.15,AR/VR Developer
+QA,Blockchain,Expert,2.46,Blockchain Developer
+Database,Biotech,Advanced,3.64,Biotech Researcher
+Cyber Security,Software Development,Expert,3.57,Backend Developer
+Mobile Development,Mobile Development,Beginner,2.87,Android Developer
+Machine Learning,Biotech,Intermediate,2.9,Clinical Analyst
+Python,AI,Beginner,3.53,ML Engineer
+Machine Learning,AI,Intermediate,3.83,AI Engineer
+Blockchain,Game Development,Intermediate,3.03,Game Developer
+Management,Software Development,Expert,3.61,Frontend Developer
+Management,DevOps,Expert,3.55,DevOps Engineer
+Cyber Security,Software Development,Intermediate,3.76,Backend Developer
+Cloud Computing,Data Science,Expert,2.04,BI Developer
+Research,Mobile Development,Advanced,2.46,iOS Developer
+Mobile Development,Game Development,Intermediate,3.37,3D Artist
+C++,QA,Advanced,3.02,Automation Engineer
+Python,AR/VR,Beginner,2.39,AR/VR Developer
+Python,Research,Advanced,3.66,Research Assistant
+Python,Software Development,Intermediate,3.72,Software Engineer
+Cloud Computing,Data Science,Intermediate,2.78,Data Scientist
+Web Development,IoT,Advanced,2.59,IoT Engineer
+UI/UX,Cyber Security,Expert,2.98,Ethical Hacker
+Web Development,Data Science,Advanced,3.59,Data Scientist
+Game Development,DevOps,Expert,2.87,DevOps Engineer
+DevOps,Software Development,Intermediate,2.96,Backend Developer
+Analytics,Mobile Development,Advanced,3.31,iOS Developer
+Analytics,Software Development,Beginner,3.0,Software Engineer
+Web Development,IoT,Expert,2.03,IoT Engineer
+Blockchain,Game Development,Intermediate,3.44,Game Developer
+DevOps,Research,Beginner,3.68,Lab Technician
+Python,Robotics,Expert,2.57,Automation Engineer
+Python,Database,Intermediate,3.64,Data Engineer
+Machine Learning,AI,Expert,2.4,AI Engineer
+Management,Robotics,Beginner,3.88,Automation Engineer
+Analytics,Research,Expert,3.09,Research Assistant
+Cloud Computing,Data Science,Intermediate,3.0,Data Analyst
+Python,Database,Expert,3.64,Database Administrator
+Data Analysis,Design,Beginner,3.03,Graphic Designer
+Management,Cyber Security,Intermediate,3.62,Security Analyst
+Machine Learning,Research,Beginner,3.48,Lab Technician
+AR/VR,Cyber Security,Expert,3.24,Penetration Tester
+Management,QA,Beginner,3.65,Automation Engineer
+UI/UX,Blockchain,Intermediate,2.59,Smart Contract Engineer
+Database,Robotics,Beginner,2.86,Robotics Engineer
+Blockchain,Cloud,Beginner,2.24,Site Reliability Engineer
+QA,Robotics,Expert,3.45,Robotics Engineer
+Mobile Development,Robotics,Beginner,3.06,Robotics Engineer
+UI/UX,Research,Expert,3.21,Lab Technician
+Cloud Computing,AR/VR,Intermediate,2.33,AR/VR Developer
+QA,Research,Intermediate,2.47,Research Assistant
+QA,AR/VR,Advanced,2.26,3D Modeler
+Analytics,Biotech,Intermediate,2.63,Clinical Analyst
+Networking,Research,Intermediate,2.82,Lab Technician
+UI/UX,Cyber Security,Expert,2.8,Ethical Hacker
+Game Development,Biotech,Expert,2.93,Clinical Analyst
+Cyber Security,Cloud,Expert,3.85,Site Reliability Engineer
+C++,Data Science,Intermediate,2.42,Data Scientist
+Database,AR/VR,Advanced,3.34,3D Modeler
+AR/VR,QA,Advanced,2.35,Automation Engineer
+Java,AR/VR,Advanced,2.32,3D Modeler
+UI/UX,Database,Expert,2.39,Database Administrator
+Management,Networking,Advanced,3.78,Network Engineer
+Analytics,Mobile Development,Expert,3.21,iOS Developer
+Management,Database,Beginner,3.96,Data Engineer
+Mobile Development,Cloud,Expert,2.66,DevOps Engineer
+Database,Management,Beginner,3.56,Product Manager
+Java,AI,Beginner,2.31,Research Scientist
+C++,Data Science,Beginner,3.88,Data Analyst
+Data Analysis,AI,Intermediate,3.49,AI Engineer
+Networking,Game Development,Intermediate,3.22,3D Artist
+C++,Cyber Security,Advanced,2.95,Ethical Hacker
+Cyber Security,Analytics,Expert,3.87,Business Analyst
+Machine Learning,Software Development,Intermediate,2.66,Software Engineer
+DevOps,Cyber Security,Intermediate,3.35,Ethical Hacker
+Web Development,Biotech,Beginner,3.05,Clinical Analyst
+AR/VR,Database,Beginner,2.35,Data Engineer
+Database,Robotics,Beginner,3.93,Automation Engineer
+Research,DevOps,Advanced,3.15,Infrastructure Engineer
+C++,Cloud,Intermediate,3.64,Site Reliability Engineer
+Game Development,QA,Expert,2.35,Automation Engineer
+UI/UX,IoT,Advanced,3.31,Embedded Systems Engineer
+Java,Database,Beginner,2.89,Database Administrator
+C++,QA,Beginner,2.79,Automation Engineer
+Machine Learning,QA,Intermediate,2.67,QA Tester
+QA,Blockchain,Advanced,3.94,Smart Contract Engineer
+Web Development,Analytics,Advanced,3.2,Analytics Consultant
+Cyber Security,Management,Intermediate,2.73,Product Manager
+Networking,Research,Expert,3.66,Lab Technician
+Cloud Computing,Mobile Development,Advanced,2.67,iOS Developer
+DevOps,Blockchain,Beginner,3.59,Smart Contract Engineer
+QA,Software Development,Beginner,2.07,Full Stack Developer
+Data Analysis,Cyber Security,Intermediate,3.75,Security Analyst
+Analytics,Analytics,Expert,3.46,Analytics Consultant
+Blockchain,Cyber Security,Beginner,2.61,Security Analyst
+Database,AI,Advanced,2.11,AI Engineer
+Analytics,Research,Advanced,2.1,Lab Technician
+Networking,DevOps,Expert,3.86,DevOps Engineer
+Python,AI,Intermediate,2.19,Research Scientist
+C++,Research,Advanced,2.67,Lab Technician
+Game Development,DevOps,Advanced,3.85,Infrastructure Engineer
+QA,Data Science,Expert,2.01,Data Analyst
+Data Analysis,Mobile Development,Expert,3.02,iOS Developer
+Management,AI,Advanced,2.67,AI Engineer
+Networking,AR/VR,Intermediate,2.71,AR/VR Developer
+QA,AI,Expert,3.29,AI Engineer
+C++,Biotech,Intermediate,3.06,Clinical Analyst
+Game Development,Management,Intermediate,2.26,Project Manager
+Machine Learning,Research,Expert,2.43,Lab Technician
+Cloud Computing,Robotics,Expert,2.45,Automation Engineer
+C++,Research,Expert,2.8,Lab Technician
+QA,Game Development,Expert,3.3,3D Artist
+C++,AI,Expert,3.26,Research Scientist
+Management,Blockchain,Intermediate,3.35,Smart Contract Engineer
+Cyber Security,Database,Advanced,2.02,Database Administrator
+Analytics,Analytics,Expert,3.58,Analytics Consultant
+UI/UX,Software Development,Expert,3.99,Backend Developer
+Cyber Security,Analytics,Intermediate,3.64,Analytics Consultant
+Game Development,Blockchain,Expert,2.97,Blockchain Developer
+C++,Mobile Development,Intermediate,2.3,Android Developer
+Java,Biotech,Beginner,2.79,Clinical Analyst
+Networking,AI,Advanced,2.66,Research Scientist
+Cyber Security,AR/VR,Expert,3.2,AR/VR Developer
+DevOps,Cloud,Intermediate,2.76,DevOps Engineer
+AR/VR,Game Development,Expert,3.84,3D Artist
+Research,IoT,Intermediate,2.56,IoT Engineer
+AR/VR,Data Science,Advanced,3.28,BI Developer
+Blockchain,DevOps,Beginner,2.8,DevOps Engineer
+Web Development,Design,Beginner,3.6,UI/UX Designer
+Mobile Development,Blockchain,Intermediate,3.66,Blockchain Developer
+Analytics,Database,Expert,2.81,Data Engineer
+Web Development,Data Science,Advanced,3.77,Data Scientist
+Research,Networking,Advanced,2.85,Systems Administrator
+Machine Learning,Analytics,Beginner,2.66,Business Analyst
+DevOps,AR/VR,Intermediate,2.47,3D Modeler
+Cyber Security,Blockchain,Advanced,3.52,Blockchain Developer
+Database,Game Development,Expert,2.77,Game Developer
+Data Analysis,AR/VR,Expert,2.79,3D Modeler
+Game Development,Data Science,Expert,3.45,Data Scientist
+C++,Management,Intermediate,2.33,Product Manager
+Cyber Security,AR/VR,Intermediate,3.26,AR/VR Developer
+Database,DevOps,Advanced,3.01,Infrastructure Engineer
+Analytics,Software Development,Expert,2.59,Full Stack Developer
+Game Development,Cloud,Advanced,3.25,Site Reliability Engineer
+Cyber Security,Research,Beginner,2.91,Research Assistant
+Database,AI,Beginner,3.88,AI Engineer
+Management,Cyber Security,Advanced,2.35,Security Analyst
+DevOps,Software Development,Intermediate,2.67,Full Stack Developer
+Cyber Security,Blockchain,Intermediate,2.07,Blockchain Developer
+Java,QA,Beginner,2.76,Automation Engineer
+Cyber Security,Design,Beginner,2.52,Graphic Designer
+QA,Software Development,Advanced,2.49,Frontend Developer
+UI/UX,IoT,Intermediate,3.29,IoT Engineer
+Cyber Security,AR/VR,Advanced,3.74,3D Modeler
+Database,Blockchain,Expert,2.15,Blockchain Developer
+Python,Design,Expert,3.05,Graphic Designer
+Mobile Development,Cloud,Beginner,2.77,DevOps Engineer
+Networking,Biotech,Beginner,2.05,Biotech Researcher
+AR/VR,AI,Advanced,3.41,Research Scientist
+Blockchain,Cyber Security,Intermediate,3.04,Ethical Hacker
+C++,Biotech,Expert,2.49,Biotech Researcher
+Management,Blockchain,Beginner,3.05,Blockchain Developer
+Blockchain,Networking,Expert,3.48,Systems Administrator
+Cloud Computing,DevOps,Beginner,2.91,Infrastructure Engineer
+Data Analysis,Analytics,Beginner,2.64,Business Analyst
+Data Analysis,AR/VR,Advanced,3.05,3D Modeler
+DevOps,Robotics,Beginner,2.82,Robotics Engineer
+Management,Cyber Security,Beginner,3.21,Security Analyst
+Machine Learning,Design,Advanced,2.64,Product Designer
+QA,DevOps,Beginner,2.01,Infrastructure Engineer
+C++,Software Development,Expert,2.64,Full Stack Developer
+Analytics,Cyber Security,Intermediate,2.93,Security Analyst
+Data Analysis,AI,Expert,3.69,Research Scientist
+Java,Database,Beginner,3.84,Data Engineer
+AR/VR,Analytics,Beginner,3.18,Analytics Consultant
+Analytics,Cyber Security,Expert,3.63,Ethical Hacker
+Machine Learning,Management,Advanced,3.99,Product Manager
+QA,Database,Expert,3.05,Database Administrator
+AR/VR,AI,Advanced,3.15,Research Scientist
+C++,Data Science,Expert,2.73,Data Analyst
+AR/VR,Analytics,Advanced,2.98,Analytics Consultant
+DevOps,Database,Advanced,3.34,Database Administrator
+Java,IoT,Expert,2.95,IoT Engineer
+Java,QA,Expert,2.91,QA Tester
+AR/VR,Research,Intermediate,2.68,Research Assistant
+UI/UX,Design,Intermediate,2.77,Graphic Designer
+Java,Data Science,Advanced,3.41,Data Scientist
+DevOps,Design,Expert,3.11,Graphic Designer
+Networking,Research,Beginner,3.15,Research Assistant
+Management,Design,Advanced,3.5,Graphic Designer
+DevOps,DevOps,Expert,2.39,Infrastructure Engineer
+C++,Analytics,Expert,2.08,Business Analyst
+Web Development,Design,Intermediate,3.89,UI/UX Designer
+QA,Analytics,Intermediate,2.85,Business Analyst
+Data Analysis,Software Development,Intermediate,3.41,Full Stack Developer
+Networking,Data Science,Intermediate,3.01,BI Developer
+Management,Design,Intermediate,3.65,Graphic Designer
+Database,Database,Advanced,2.73,Data Engineer
+QA,Robotics,Expert,3.27,Robotics Engineer
+QA,AI,Advanced,2.58,ML Engineer
+Cyber Security,Data Science,Advanced,2.1,BI Developer
+Cloud Computing,Networking,Expert,3.62,Systems Administrator
+AR/VR,Robotics,Beginner,2.51,Automation Engineer
+Database,AR/VR,Advanced,3.71,AR/VR Developer
+DevOps,Database,Beginner,2.27,Database Administrator
+QA,Mobile Development,Expert,3.19,iOS Developer
+Machine Learning,Research,Advanced,3.84,Lab Technician
+DevOps,AI,Advanced,2.03,ML Engineer
+Research,Database,Advanced,3.99,Database Administrator
+Java,Robotics,Beginner,3.96,Robotics Engineer
+QA,Networking,Beginner,3.75,Systems Administrator
+Cyber Security,Mobile Development,Advanced,2.62,Android Developer
+Cyber Security,Cyber Security,Advanced,2.02,Penetration Tester
+Networking,Blockchain,Beginner,2.84,Blockchain Developer
+QA,IoT,Advanced,3.31,IoT Engineer
+Cloud Computing,IoT,Expert,2.92,Embedded Systems Engineer
+Python,Cyber Security,Intermediate,3.44,Security Analyst
+Mobile Development,QA,Beginner,3.45,Automation Engineer
+Web Development,Data Science,Expert,3.48,Data Scientist
+Game Development,Blockchain,Advanced,3.94,Smart Contract Engineer
+UI/UX,Cyber Security,Expert,3.07,Security Analyst
+Web Development,Mobile Development,Intermediate,3.75,iOS Developer
+Java,Design,Advanced,3.77,Graphic Designer
+Machine Learning,AR/VR,Expert,3.88,3D Modeler
+AR/VR,Game Development,Intermediate,3.86,Game Developer
+Game Development,Networking,Expert,2.65,Network Engineer
+Blockchain,Cloud,Beginner,3.75,Site Reliability Engineer
+QA,Networking,Intermediate,2.45,Network Engineer
+Networking,IoT,Beginner,3.92,IoT Engineer
+Management,Biotech,Beginner,2.6,Biotech Researcher
+AR/VR,Game Development,Intermediate,2.4,3D Artist
+AR/VR,AR/VR,Expert,3.06,AR/VR Developer
+DevOps,Software Development,Advanced,2.72,Backend Developer
+C++,Blockchain,Beginner,3.15,Blockchain Developer
+Java,Biotech,Beginner,2.95,Biotech Researcher
+Mobile Development,Networking,Advanced,2.39,Network Engineer
+Analytics,Cloud,Advanced,2.46,Cloud Engineer
+AR/VR,AR/VR,Expert,3.64,AR/VR Developer
+Research,Management,Advanced,3.94,Project Manager
+Management,Analytics,Expert,3.94,Business Analyst
+Blockchain,Networking,Intermediate,3.14,Network Engineer
+Management,AR/VR,Expert,3.74,3D Modeler
+Mobile Development,Software Development,Beginner,3.32,Backend Developer
+Java,AR/VR,Advanced,2.16,3D Modeler
+Game Development,Management,Advanced,3.94,Product Manager
+Java,Networking,Beginner,3.46,Network Engineer
+DevOps,Management,Advanced,2.25,Product Manager
+QA,Data Science,Beginner,3.1,Data Analyst
+Web Development,AI,Advanced,2.02,AI Engineer
+Analytics,Software Development,Beginner,3.01,Full Stack Developer
+Web Development,Mobile Development,Beginner,2.89,iOS Developer
+Management,Software Development,Intermediate,3.51,Backend Developer
+QA,Game Development,Advanced,3.09,Game Developer
+C++,Software Development,Advanced,3.46,Frontend Developer
+Java,Robotics,Beginner,2.89,Robotics Engineer
+Blockchain,Robotics,Beginner,2.29,Automation Engineer
+Networking,QA,Beginner,3.8,QA Tester
+UI/UX,Networking,Expert,3.66,Systems Administrator
+Research,Cyber Security,Expert,3.04,Penetration Tester
+Networking,Cloud,Advanced,2.24,Cloud Engineer
+C++,AR/VR,Intermediate,3.99,AR/VR Developer
+C++,Management,Beginner,2.63,Project Manager
+Machine Learning,Data Science,Beginner,2.7,BI Developer
+C++,Robotics,Intermediate,2.47,Robotics Engineer
+Research,Data Science,Expert,3.62,Data Analyst
+QA,Research,Expert,3.84,Lab Technician
+Python,Design,Intermediate,3.35,UI/UX Designer
+Research,Data Science,Advanced,3.89,BI Developer
+Cloud Computing,Blockchain,Intermediate,3.44,Blockchain Developer
+AR/VR,Mobile Development,Advanced,3.03,Android Developer
+DevOps,Robotics,Expert,3.25,Robotics Engineer
+Networking,Database,Intermediate,3.42,Database Administrator
+Python,Software Development,Expert,4.0,Full Stack Developer
+Research,Research,Expert,2.88,Research Assistant
+Java,Robotics,Intermediate,2.93,Automation Engineer
+Web Development,Data Science,Expert,3.26,Data Analyst
+Web Development,Database,Beginner,3.42,Database Administrator
+Python,Analytics,Expert,3.79,Analytics Consultant
+Database,Cyber Security,Advanced,2.56,Penetration Tester
+QA,DevOps,Intermediate,2.78,DevOps Engineer
+AR/VR,AI,Beginner,2.37,ML Engineer
+Data Analysis,AI,Beginner,2.48,AI Engineer
+Game Development,Game Development,Beginner,3.82,3D Artist
+Game Development,Management,Intermediate,3.58,Project Manager
+Management,QA,Beginner,2.06,QA Tester
+Analytics,Software Development,Intermediate,3.82,Full Stack Developer
+QA,Mobile Development,Expert,2.71,Android Developer
+Research,Database,Intermediate,2.58,Database Administrator
+Machine Learning,Software Development,Expert,2.4,Full Stack Developer
+Database,Cyber Security,Advanced,2.88,Ethical Hacker
+Cloud Computing,IoT,Beginner,3.44,IoT Engineer
+Blockchain,AI,Beginner,2.09,ML Engineer
+Cloud Computing,Cloud,Advanced,2.08,Cloud Engineer
+Networking,Management,Beginner,3.52,Product Manager
+Mobile Development,Mobile Development,Intermediate,3.55,iOS Developer
+Cloud Computing,Management,Beginner,3.04,Product Manager
+Machine Learning,Game Development,Advanced,2.04,3D Artist
+Data Analysis,Database,Beginner,2.19,Database Administrator
+Blockchain,Design,Expert,2.98,Product Designer
+Game Development,IoT,Beginner,3.67,IoT Engineer
+Research,Game Development,Advanced,2.46,Game Developer
+Web Development,AI,Intermediate,2.84,ML Engineer
+Data Analysis,DevOps,Advanced,2.87,Infrastructure Engineer
+Database,AR/VR,Beginner,2.46,3D Modeler
+Web Development,Game Development,Intermediate,3.62,Game Developer
+Cloud Computing,Data Science,Advanced,2.7,BI Developer
+Game Development,Software Development,Expert,2.45,Software Engineer
+Networking,Blockchain,Advanced,2.23,Blockchain Developer
+Cloud Computing,Blockchain,Intermediate,3.02,Blockchain Developer
+Machine Learning,Biotech,Intermediate,2.33,Biotech Researcher
+Python,Design,Intermediate,2.15,UI/UX Designer
+Management,Research,Beginner,3.06,Lab Technician
+Research,QA,Expert,2.48,Automation Engineer
+DevOps,DevOps,Intermediate,3.73,DevOps Engineer
+C++,Analytics,Intermediate,2.68,Business Analyst
+Machine Learning,Game Development,Intermediate,3.44,3D Artist
+Database,Research,Intermediate,2.78,Research Assistant
+QA,Biotech,Advanced,3.12,Biotech Researcher
+Game Development,Research,Beginner,3.53,Lab Technician
+Cyber Security,Cyber Security,Beginner,3.39,Security Analyst
+Cloud Computing,Robotics,Beginner,2.45,Robotics Engineer
+Mobile Development,Data Science,Advanced,3.9,Data Analyst
+AR/VR,DevOps,Expert,2.69,Infrastructure Engineer
+Database,Cyber Security,Expert,3.97,Ethical Hacker
+Game Development,Analytics,Expert,3.78,Analytics Consultant
+Cyber Security,Management,Intermediate,2.98,Project Manager
+C++,Database,Intermediate,2.18,Database Administrator
+DevOps,Management,Intermediate,3.6,Product Manager
+Machine Learning,Networking,Advanced,2.87,Network Engineer
+DevOps,Game Development,Expert,3.73,Game Developer
+Machine Learning,Database,Beginner,2.68,Database Administrator
+Python,Database,Beginner,3.23,Data Engineer
+Game Development,Biotech,Beginner,3.92,Biotech Researcher
+Blockchain,Networking,Intermediate,2.4,Systems Administrator
+Networking,Biotech,Expert,3.04,Biotech Researcher
+Research,IoT,Intermediate,3.68,Embedded Systems Engineer
+Cloud Computing,Biotech,Advanced,3.08,Clinical Analyst
+UI/UX,Cyber Security,Beginner,2.12,Security Analyst
+Python,Cloud,Advanced,2.54,DevOps Engineer
+Database,AR/VR,Intermediate,2.32,AR/VR Developer
+Analytics,Networking,Intermediate,3.82,Systems Administrator
+QA,Management,Advanced,2.04,Project Manager
+Cloud Computing,Database,Expert,3.56,Data Engineer
+Game Development,Robotics,Beginner,3.05,Automation Engineer
+Cloud Computing,Data Science,Expert,2.44,BI Developer
+Research,Management,Intermediate,3.51,Product Manager
+Networking,Mobile Development,Advanced,2.8,iOS Developer
+DevOps,DevOps,Advanced,2.89,DevOps Engineer
+C++,Networking,Expert,2.86,Network Engineer
+Blockchain,Design,Beginner,2.11,UI/UX Designer
+Blockchain,Biotech,Intermediate,3.8,Clinical Analyst
+Research,DevOps,Advanced,2.21,DevOps Engineer
+Database,Design,Beginner,3.14,Product Designer
+C++,Networking,Expert,3.5,Network Engineer
+DevOps,Game Development,Intermediate,3.34,Game Developer
+Machine Learning,Blockchain,Expert,3.16,Blockchain Developer
+Python,Networking,Beginner,2.1,Systems Administrator
+Web Development,Analytics,Expert,3.05,Business Analyst
+Analytics,QA,Advanced,2.55,QA Tester
+Java,Game Development,Expert,2.91,3D Artist
+DevOps,Analytics,Advanced,3.54,Analytics Consultant
+Database,Cloud,Expert,3.67,Cloud Engineer
+Machine Learning,Mobile Development,Expert,2.99,Android Developer
+UI/UX,Design,Beginner,2.4,Graphic Designer

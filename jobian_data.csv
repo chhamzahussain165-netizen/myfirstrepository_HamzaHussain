@@ -1,0 +1,501 @@
+Current_Field,Skills,Experience_Years,Interest,Suggested_Role
+DevOps,Photoshop,2,Freelancing,Startup Founder
+Research,Angular,0,Community,Startup Founder
+Design,Kubernetes,5,Research,Trainer
+Cloud,SQL,4,Community,Cloud Architect
+Management,C++,4,Technical Growth,Freelancer
+Cloud,Terraform,1,Open Source,Security Consultant
+QA,Angular,4,Community,Freelancer
+Management,Python,4,Mentoring,Tech Lead
+Design,Kubernetes,4,Management,Tech Lead
+DevOps,Illustrator,2,Management,Project Manager
+Networking,Ethical Hacking,10,Community,Senior Developer
+QA,Illustrator,3,Management,Cloud Architect
+Software,Photoshop,9,Teaching,Tech Lead
+Security,Python,6,Management,Startup Founder
+Management,Swift,2,Freelancing,Tech Lead
+Data,Kubernetes,6,Management,Senior Developer
+Networking,Linux,9,Technical Growth,Security Consultant
+Data,Node.js,8,Community,Cloud Architect
+Networking,UI Design,2,Technical Growth,Project Manager
+Data,Docker,4,Teaching,Tech Lead
+QA,C++,4,Freelancing,Project Manager
+Data,AWS,2,Technical Growth,Freelancer
+DevOps,Node.js,10,Innovation,Cloud Architect
+Security,Node.js,2,Freelancing,Project Manager
+Management,Node.js,7,Mentoring,Freelancer
+Management,Angular,9,Teaching,Freelancer
+Design,Java,8,Teaching,Trainer
+QA,React,1,Open Source,Research Analyst
+Security,Kotlin,9,Entrepreneurship,Research Analyst
+QA,Kubernetes,6,Entrepreneurship,Security Consultant
+QA,UI Design,9,Freelancing,Startup Founder
+Security,Photoshop,8,Mentoring,Startup Founder
+Design,Linux,10,Freelancing,Startup Founder
+Cloud,SQL,3,Mentoring,Freelancer
+Security,UI Design,4,Mentoring,Freelancer
+DevOps,Photoshop,9,Research,Trainer
+Software,Terraform,5,Management,Cloud Architect
+Design,AWS,8,Teaching,Consultant
+DevOps,Kotlin,5,Innovation,Freelancer
+Data,Terraform,4,Entrepreneurship,Startup Founder
+Networking,Node.js,1,Freelancing,Security Consultant
+Data,AWS,2,Teaching,Security Consultant
+DevOps,AWS,10,Teaching,Tech Lead
+Cloud,Kotlin,3,Open Source,Architect
+Design,Angular,4,Technical Growth,Consultant
+Research,Python,10,Teaching,Project Manager
+Design,Node.js,5,Technical Growth,Startup Founder
+Design,Angular,8,Open Source,Trainer
+QA,Illustrator,0,Management,Tech Lead
+Research,C++,7,Freelancing,Trainer
+Software,Docker,8,Freelancing,Security Consultant
+DevOps,AWS,0,Community,Startup Founder
+Cloud,SQL,6,Mentoring,Architect
+Research,Terraform,4,Freelancing,Architect
+QA,Python,7,Freelancing,Consultant
+Security,SQL,6,Entrepreneurship,Cloud Architect
+Networking,Illustrator,2,Innovation,Research Analyst
+Software,Swift,7,Management,Tech Lead
+Networking,Terraform,6,Innovation,Project Manager
+Networking,Terraform,4,Community,Startup Founder
+Security,React,1,Research,Architect
+Management,Kubernetes,1,Mentoring,Freelancer
+QA,Terraform,3,Research,Cloud Architect
+Software,Photoshop,9,Technical Growth,Tech Lead
+Design,UI Design,7,Open Source,Cloud Architect
+DevOps,React,7,Freelancing,Freelancer
+QA,Kubernetes,7,Research,Research Analyst
+Data,Ethical Hacking,8,Innovation,Consultant
+DevOps,SQL,1,Research,Project Manager
+Cloud,Kubernetes,2,Innovation,Startup Founder
+Management,UI Design,10,Open Source,Consultant
+QA,React,3,Open Source,Security Consultant
+Networking,SQL,2,Freelancing,Startup Founder
+QA,Kotlin,0,Teaching,Freelancer
+Cloud,Terraform,2,Mentoring,Freelancer
+Design,Python,5,Innovation,Tech Lead
+Cloud,Ethical Hacking,6,Mentoring,Startup Founder
+Security,Java,4,Management,Consultant
+QA,Photoshop,7,Teaching,Architect
+Data,Java,6,Research,Project Manager
+Software,Photoshop,2,Entrepreneurship,Architect
+Software,Swift,1,Innovation,Security Consultant
+Management,Kotlin,2,Mentoring,Research Analyst
+QA,Swift,10,Management,Architect
+Research,Swift,2,Open Source,Tech Lead
+Research,Photoshop,0,Entrepreneurship,Trainer
+Software,React,8,Innovation,Startup Founder
+Design,Illustrator,7,Research,Research Analyst
+Cloud,Angular,5,Management,Architect
+DevOps,Swift,4,Freelancing,Consultant
+Security,Linux,9,Freelancing,Senior Developer
+Cloud,Angular,4,Research,Architect
+Software,SQL,7,Innovation,Startup Founder
+QA,Linux,4,Technical Growth,Trainer
+Management,Linux,0,Management,Tech Lead
+Design,Angular,9,Mentoring,Startup Founder
+Software,Angular,8,Management,Architect
+Software,Illustrator,10,Freelancing,Security Consultant
+Security,SQL,1,Freelancing,Senior Developer
+Management,SQL,0,Teaching,Startup Founder
+Cloud,Kubernetes,5,Innovation,Research Analyst
+Cloud,Kubernetes,7,Teaching,Research Analyst
+Networking,Angular,8,Community,Project Manager
+Management,Angular,8,Community,Startup Founder
+Design,Terraform,2,Community,Consultant
+Design,Angular,9,Teaching,Architect
+Management,Angular,5,Freelancing,Freelancer
+Management,Swift,8,Open Source,Freelancer
+Research,Python,5,Entrepreneurship,Architect
+Management,Node.js,3,Technical Growth,Project Manager
+Management,UI Design,6,Teaching,Security Consultant
+Security,Photoshop,0,Innovation,Tech Lead
+Data,Illustrator,3,Research,Senior Developer
+Research,Illustrator,10,Open Source,Cloud Architect
+Networking,Swift,6,Technical Growth,Trainer
+Data,React,10,Mentoring,Security Consultant
+Management,C++,2,Management,Project Manager
+Networking,Photoshop,7,Research,Architect
+Cloud,C++,2,Entrepreneurship,Cloud Architect
+Security,Java,6,Management,Security Consultant
+Management,Photoshop,10,Teaching,Senior Developer
+Software,AWS,9,Technical Growth,Security Consultant
+Networking,Angular,1,Community,Project Manager
+QA,UI Design,9,Innovation,Project Manager
+Security,Terraform,8,Innovation,Startup Founder
+Research,Swift,10,Innovation,Cloud Architect
+QA,Swift,3,Technical Growth,Senior Developer
+Cloud,Kubernetes,6,Freelancing,Architect
+Cloud,Swift,6,Community,Tech Lead
+Networking,Ethical Hacking,0,Community,Senior Developer
+Software,Ethical Hacking,1,Community,Project Manager
+Data,React,0,Mentoring,Cloud Architect
+Software,Illustrator,9,Open Source,Security Consultant
+Data,Kubernetes,0,Open Source,Tech Lead
+Data,Java,6,Mentoring,Architect
+DevOps,Docker,0,Innovation,Research Analyst
+QA,React,4,Open Source,Cloud Architect
+Research,Terraform,4,Community,Security Consultant
+Management,Angular,6,Freelancing,Trainer
+Networking,React,5,Management,Security Consultant
+Security,Ethical Hacking,6,Freelancing,Research Analyst
+Research,Angular,6,Innovation,Startup Founder
+Security,UI Design,0,Open Source,Cloud Architect
+Cloud,Angular,7,Research,Research Analyst
+Design,AWS,6,Innovation,Research Analyst
+Design,Kubernetes,4,Mentoring,Consultant
+Design,Swift,4,Freelancing,Research Analyst
+Management,Kotlin,9,Open Source,Consultant
+Design,Photoshop,3,Entrepreneurship,Trainer
+Security,SQL,10,Technical Growth,Architect
+Design,Swift,8,Innovation,Tech Lead
+Research,Angular,8,Management,Architect
+Cloud,Ethical Hacking,2,Management,Cloud Architect
+Management,Swift,7,Management,Consultant
+Cloud,Java,2,Open Source,Startup Founder
+Design,AWS,8,Freelancing,Startup Founder
+Cloud,Illustrator,7,Entrepreneurship,Freelancer
+Cloud,Terraform,7,Research,Startup Founder
+Cloud,Docker,5,Open Source,Senior Developer
+Design,Photoshop,10,Research,Tech Lead
+Data,Java,9,Technical Growth,Freelancer
+Design,SQL,9,Open Source,Cloud Architect
+Data,Illustrator,4,Research,Trainer
+QA,Ethical Hacking,8,Research,Research Analyst
+Security,Photoshop,5,Research,Startup Founder
+Security,Docker,3,Technical Growth,Cloud Architect
+Networking,Docker,5,Community,Security Consultant
+Security,Docker,0,Technical Growth,Project Manager
+Management,SQL,0,Mentoring,Startup Founder
+Data,Kotlin,7,Teaching,Consultant
+Management,Docker,0,Teaching,Senior Developer
+Research,UI Design,5,Teaching,Security Consultant
+Data,Kubernetes,1,Management,Freelancer
+Software,Kotlin,7,Freelancing,Trainer
+Data,Swift,10,Management,Consultant
+Security,Kotlin,2,Open Source,Consultant
+Management,Node.js,0,Entrepreneurship,Trainer
+Networking,Node.js,10,Teaching,Security Consultant
+Design,Swift,5,Freelancing,Startup Founder
+QA,Linux,9,Teaching,Startup Founder
+DevOps,Ethical Hacking,3,Technical Growth,Consultant
+Design,Photoshop,9,Management,Architect
+Data,Ethical Hacking,7,Teaching,Trainer
+Design,Illustrator,9,Research,Freelancer
+Design,Linux,7,Innovation,Consultant
+Cloud,React,9,Teaching,Tech Lead
+Software,Angular,1,Entrepreneurship,Cloud Architect
+Software,Illustrator,2,Open Source,Project Manager
+Research,Linux,8,Innovation,Cloud Architect
+Security,Python,8,Research,Research Analyst
+Software,UI Design,2,Community,Architect
+Data,Ethical Hacking,7,Community,Cloud Architect
+Cloud,Ethical Hacking,10,Management,Architect
+Cloud,UI Design,7,Mentoring,Security Consultant
+Research,Kotlin,6,Research,Project Manager
+Research,Linux,8,Open Source,Project Manager
+Management,Terraform,0,Open Source,Research Analyst
+DevOps,Photoshop,8,Management,Trainer
+Management,Terraform,7,Research,Freelancer
+Cloud,Angular,3,Freelancing,Startup Founder
+Cloud,Python,10,Open Source,Senior Developer
+Software,Illustrator,10,Innovation,Trainer
+Cloud,Photoshop,9,Innovation,Tech Lead
+Research,Node.js,0,Freelancing,Startup Founder
+Security,C++,7,Innovation,Trainer
+Networking,Linux,3,Research,Startup Founder
+DevOps,Terraform,3,Technical Growth,Startup Founder
+Design,Docker,4,Technical Growth,Security Consultant
+QA,Docker,1,Mentoring,Tech Lead
+Networking,Java,7,Innovation,Consultant
+Management,C++,10,Open Source,Consultant
+Design,React,0,Research,Project Manager
+Security,Kubernetes,1,Freelancing,Senior Developer
+Security,Kotlin,10,Research,Architect
+Data,Angular,10,Community,Consultant
+Data,Swift,2,Entrepreneurship,Cloud Architect
+Software,Docker,2,Innovation,Trainer
+Research,Node.js,6,Research,Cloud Architect
+Data,Python,2,Innovation,Architect
+Design,Illustrator,9,Freelancing,Freelancer
+Management,Docker,2,Innovation,Research Analyst
+DevOps,Photoshop,6,Mentoring,Consultant
+Design,Terraform,5,Technical Growth,Startup Founder
+DevOps,C++,8,Technical Growth,Research Analyst
+DevOps,Ethical Hacking,9,Technical Growth,Security Consultant
+Security,Angular,8,Research,Senior Developer
+Data,C++,0,Freelancing,Research Analyst
+QA,Angular,0,Innovation,Consultant
+DevOps,UI Design,7,Innovation,Consultant
+Software,Kubernetes,10,Open Source,Security Consultant
+Cloud,Terraform,1,Open Source,Freelancer
+Cloud,UI Design,7,Freelancing,Tech Lead
+Design,UI Design,2,Community,Consultant
+Research,Node.js,1,Innovation,Research Analyst
+Security,Java,10,Teaching,Trainer
+QA,Swift,7,Entrepreneurship,Tech Lead
+Networking,Kotlin,9,Management,Security Consultant
+Management,Illustrator,10,Innovation,Freelancer
+Security,SQL,0,Research,Tech Lead
+QA,Angular,0,Entrepreneurship,Consultant
+Data,Photoshop,7,Open Source,Startup Founder
+DevOps,Kubernetes,5,Innovation,Research Analyst
+DevOps,Illustrator,3,Open Source,Tech Lead
+Management,UI Design,3,Innovation,Research Analyst
+QA,Linux,8,Freelancing,Trainer
+Management,Linux,3,Innovation,Freelancer
+Research,Angular,7,Freelancing,Security Consultant
+Software,SQL,5,Teaching,Trainer
+QA,Angular,4,Innovation,Research Analyst
+Management,UI Design,10,Entrepreneurship,Freelancer
+Software,Linux,6,Research,Cloud Architect
+Management,Photoshop,5,Mentoring,Security Consultant
+Software,Illustrator,2,Innovation,Security Consultant
+Cloud,Docker,4,Entrepreneurship,Trainer
+Research,SQL,2,Mentoring,Senior Developer
+Management,Terraform,0,Technical Growth,Trainer
+Management,Swift,9,Innovation,Startup Founder
+DevOps,Terraform,10,Open Source,Senior Developer
+Cloud,UI Design,2,Open Source,Security Consultant
+DevOps,Linux,2,Mentoring,Cloud Architect
+Security,UI Design,3,Community,Freelancer
+Research,React,5,Innovation,Project Manager
+DevOps,Docker,10,Technical Growth,Tech Lead
+Cloud,Photoshop,5,Technical Growth,Research Analyst
+Networking,SQL,4,Management,Tech Lead
+QA,Java,3,Technical Growth,Tech Lead
+Data,Swift,10,Community,Tech Lead
+Security,Kotlin,5,Innovation,Research Analyst
+Management,Swift,0,Research,Security Consultant
+Security,Java,6,Management,Consultant
+Data,AWS,9,Research,Project Manager
+Data,Java,5,Mentoring,Startup Founder
+Networking,Ethical Hacking,10,Mentoring,Architect
+Software,Swift,1,Freelancing,Architect
+Research,UI Design,0,Technical Growth,Research Analyst
+Data,AWS,5,Open Source,Tech Lead
+Research,Kotlin,1,Entrepreneurship,Senior Developer
+Research,Kotlin,7,Technical Growth,Security Consultant
+Networking,Illustrator,5,Open Source,Cloud Architect
+DevOps,SQL,3,Research,Freelancer
+Security,UI Design,1,Research,Cloud Architect
+Networking,Linux,7,Technical Growth,Senior Developer
+Research,SQL,1,Mentoring,Architect
+Management,Python,10,Technical Growth,Architect
+Data,Java,5,Management,Project Manager
+Software,Illustrator,7,Teaching,Security Consultant
+Data,Angular,7,Entrepreneurship,Research Analyst
+Data,SQL,4,Entrepreneurship,Trainer
+DevOps,Docker,7,Open Source,Senior Developer
+Data,Java,6,Technical Growth,Project Manager
+Data,Kubernetes,4,Mentoring,Senior Developer
+QA,Docker,0,Freelancing,Architect
+QA,Ethical Hacking,3,Mentoring,Cloud Architect
+Design,Illustrator,0,Innovation,Security Consultant
+Networking,Kubernetes,3,Management,Trainer
+Design,Kubernetes,1,Community,Cloud Architect
+Cloud,Ethical Hacking,7,Community,Startup Founder
+Security,Photoshop,1,Freelancing,Startup Founder
+Networking,Kotlin,1,Management,Consultant
+Data,Terraform,3,Open Source,Senior Developer
+Networking,Node.js,8,Technical Growth,Startup Founder
+DevOps,C++,9,Freelancing,Consultant
+Research,Kotlin,4,Research,Consultant
+Software,Angular,9,Technical Growth,Consultant
+Management,AWS,0,Entrepreneurship,Startup Founder
+Networking,React,7,Freelancing,Security Consultant
+Networking,AWS,1,Teaching,Consultant
+QA,Terraform,8,Research,Consultant
+Software,Java,4,Research,Security Consultant
+Cloud,Docker,7,Entrepreneurship,Project Manager
+DevOps,Illustrator,6,Innovation,Architect
+Management,Kotlin,1,Innovation,Cloud Architect
+DevOps,Node.js,0,Teaching,Research Analyst
+QA,Terraform,3,Innovation,Consultant
+DevOps,UI Design,3,Mentoring,Senior Developer
+Data,Angular,3,Mentoring,Cloud Architect
+Networking,Terraform,0,Teaching,Startup Founder
+Software,Photoshop,2,Innovation,Startup Founder
+Design,Java,8,Freelancing,Consultant
+QA,Angular,8,Freelancing,Cloud Architect
+Data,Photoshop,9,Freelancing,Freelancer
+Research,AWS,6,Technical Growth,Trainer
+Software,Node.js,1,Open Source,Senior Developer
+Data,Python,3,Entrepreneurship,Cloud Architect
+Data,Java,1,Research,Senior Developer
+Research,Terraform,6,Teaching,Freelancer
+Cloud,Kotlin,5,Mentoring,Startup Founder
+Design,C++,2,Entrepreneurship,Freelancer
+Management,Linux,6,Open Source,Consultant
+Management,React,0,Innovation,Startup Founder
+Data,SQL,6,Technical Growth,Senior Developer
+Networking,Python,7,Management,Startup Founder
+Research,UI Design,4,Mentoring,Trainer
+QA,Photoshop,0,Mentoring,Architect
+QA,Ethical Hacking,8,Freelancing,Tech Lead
+Security,Illustrator,8,Management,Research Analyst
+Design,Java,3,Technical Growth,Trainer
+DevOps,Python,7,Entrepreneurship,Project Manager
+Design,Swift,2,Open Source,Consultant
+Management,Python,9,Teaching,Architect
+Cloud,Photoshop,3,Freelancing,Security Consultant
+QA,Linux,3,Management,Senior Developer
+Networking,Python,1,Entrepreneurship,Trainer
+Management,Ethical Hacking,5,Innovation,Startup Founder
+QA,SQL,2,Technical Growth,Tech Lead
+Design,AWS,7,Management,Senior Developer
+Security,Ethical Hacking,5,Innovation,Freelancer
+Data,Terraform,5,Teaching,Architect
+QA,Python,10,Research,Consultant
+Networking,SQL,6,Innovation,Tech Lead
+Security,Docker,6,Entrepreneurship,Cloud Architect
+Networking,Node.js,0,Mentoring,Startup Founder
+Design,Swift,2,Management,Freelancer
+Software,Terraform,9,Community,Cloud Architect
+Security,Ethical Hacking,7,Open Source,Consultant
+QA,React,6,Innovation,Senior Developer
+Software,Java,3,Teaching,Startup Founder
+QA,C++,10,Teaching,Research Analyst
+Research,Angular,7,Entrepreneurship,Freelancer
+DevOps,Kubernetes,2,Management,Consultant
+QA,C++,8,Mentoring,Startup Founder
+Software,Java,2,Entrepreneurship,Tech Lead
+Research,React,8,Entrepreneurship,Senior Developer
+Design,SQL,5,Research,Freelancer
+Cloud,Swift,9,Freelancing,Research Analyst
+DevOps,UI Design,7,Entrepreneurship,Senior Developer
+Data,React,7,Teaching,Cloud Architect
+Software,SQL,8,Entrepreneurship,Startup Founder
+Design,UI Design,3,Management,Research Analyst
+Management,AWS,3,Open Source,Consultant
+Data,Kubernetes,5,Open Source,Senior Developer
+Software,Terraform,2,Innovation,Tech Lead
+Management,Illustrator,8,Management,Senior Developer
+Design,Linux,10,Teaching,Consultant
+Software,Terraform,9,Community,Security Consultant
+Security,Ethical Hacking,7,Innovation,Architect
+Research,Python,6,Community,Security Consultant
+Research,Kotlin,7,Mentoring,Startup Founder
+Research,SQL,4,Innovation,Consultant
+DevOps,Photoshop,6,Research,Cloud Architect
+Research,SQL,3,Community,Security Consultant
+Software,Ethical Hacking,0,Mentoring,Consultant
+Software,Terraform,5,Freelancing,Consultant
+Cloud,Docker,2,Management,Consultant
+QA,Kubernetes,2,Mentoring,Research Analyst
+Data,Kubernetes,10,Mentoring,Architect
+Networking,React,0,Teaching,Freelancer
+DevOps,UI Design,5,Innovation,Architect
+QA,Java,1,Mentoring,Consultant
+QA,Kotlin,7,Mentoring,Senior Developer
+Software,SQL,5,Freelancing,Trainer
+Management,SQL,1,Research,Research Analyst
+Data,Linux,2,Teaching,Senior Developer
+Research,Linux,8,Teaching,Freelancer
+Software,Photoshop,8,Mentoring,Trainer
+DevOps,Illustrator,4,Research,Tech Lead
+Security,SQL,8,Management,Senior Developer
+Design,React,0,Teaching,Research Analyst
+Software,Linux,8,Management,Trainer
+Design,Illustrator,4,Teaching,Cloud Architect
+Data,AWS,6,Entrepreneurship,Freelancer
+Networking,Python,8,Innovation,Tech Lead
+Networking,Kubernetes,10,Management,Trainer
+Security,Java,3,Mentoring,Freelancer
+Networking,Docker,3,Management,Trainer
+Cloud,Swift,0,Management,Architect
+Cloud,UI Design,0,Teaching,Startup Founder
+Data,UI Design,8,Innovation,Startup Founder
+Management,React,2,Open Source,Cloud Architect
+Design,Docker,7,Research,Cloud Architect
+Data,Illustrator,4,Teaching,Trainer
+Networking,Docker,5,Mentoring,Startup Founder
+Data,Java,6,Open Source,Architect
+Security,Terraform,6,Teaching,Senior Developer
+Security,React,7,Entrepreneurship,Trainer
+Design,Python,2,Community,Freelancer
+Networking,Illustrator,2,Freelancing,Trainer
+Cloud,Angular,4,Community,Security Consultant
+Data,React,0,Entrepreneurship,Research Analyst
+Cloud,Terraform,0,Innovation,Freelancer
+Management,React,3,Community,Cloud Architect
+DevOps,Angular,6,Management,Startup Founder
+Software,Docker,5,Open Source,Cloud Architect
+Networking,Illustrator,6,Mentoring,Cloud Architect
+Design,Angular,2,Mentoring,Senior Developer
+QA,Kubernetes,4,Technical Growth,Consultant
+Networking,Photoshop,3,Innovation,Trainer
+Software,SQL,1,Innovation,Senior Developer
+Data,Photoshop,0,Teaching,Research Analyst
+Security,Angular,8,Teaching,Startup Founder
+Cloud,Linux,9,Community,Architect
+QA,Linux,9,Management,Senior Developer
+Design,Node.js,1,Open Source,Architect
+DevOps,Linux,2,Research,Cloud Architect
+Security,Kotlin,3,Management,Startup Founder
+DevOps,React,10,Community,Senior Developer
+Research,Java,10,Mentoring,Freelancer
+Research,Ethical Hacking,5,Teaching,Startup Founder
+Management,Docker,8,Entrepreneurship,Senior Developer
+Management,Kubernetes,1,Technical Growth,Architect
+Security,AWS,5,Research,Cloud Architect
+DevOps,C++,2,Freelancing,Freelancer
+Cloud,Ethical Hacking,7,Teaching,Startup Founder
+Management,Python,8,Technical Growth,Trainer
+Data,Java,6,Freelancing,Security Consultant
+Security,Java,3,Freelancing,Trainer
+QA,Kubernetes,5,Teaching,Project Manager
+Security,Node.js,9,Entrepreneurship,Trainer
+Design,AWS,10,Innovation,Cloud Architect
+Data,C++,7,Teaching,Freelancer
+QA,SQL,6,Innovation,Architect
+Data,Node.js,7,Research,Trainer
+DevOps,Photoshop,1,Mentoring,Startup Founder
+Design,Linux,6,Management,Project Manager
+DevOps,Illustrator,1,Entrepreneurship,Security Consultant
+Data,Photoshop,2,Entrepreneurship,Security Consultant
+Research,Docker,9,Research,Project Manager
+DevOps,React,6,Entrepreneurship,Cloud Architect
+Software,Swift,8,Research,Senior Developer
+Software,React,10,Innovation,Freelancer
+Data,Kotlin,2,Research,Architect
+Management,UI Design,0,Management,Security Consultant
+QA,Photoshop,0,Entrepreneurship,Research Analyst
+Cloud,Java,1,Teaching,Trainer
+QA,Angular,10,Technical Growth,Cloud Architect
+Design,Ethical Hacking,10,Mentoring,Consultant
+Design,Terraform,8,Innovation,Freelancer
+Cloud,Java,0,Technical Growth,Architect
+Design,Docker,6,Management,Tech Lead
+Research,SQL,6,Freelancing,Cloud Architect
+QA,React,7,Management,Tech Lead
+Management,Python,9,Technical Growth,Consultant
+Management,Docker,8,Freelancing,Senior Developer
+Security,C++,10,Freelancing,Freelancer
+QA,Python,5,Mentoring,Freelancer
+Networking,Photoshop,9,Mentoring,Security Consultant
+Design,C++,3,Mentoring,Senior Developer
+Research,Kubernetes,6,Mentoring,Consultant
+Cloud,Docker,6,Open Source,Startup Founder
+DevOps,Node.js,7,Teaching,Trainer
+Data,Photoshop,6,Entrepreneurship,Freelancer
+Design,SQL,1,Open Source,Freelancer
+Networking,SQL,2,Management,Senior Developer
+DevOps,Illustrator,4,Open Source,Startup Founder
+Research,Angular,9,Open Source,Research Analyst
+Management,Java,6,Research,Cloud Architect
+Research,Swift,6,Freelancing,Tech Lead
+Research,UI Design,5,Teaching,Consultant
+Research,UI Design,4,Open Source,Research Analyst
+QA,Illustrator,3,Entrepreneurship,Consultant
+Data,Kubernetes,4,Technical Growth,Architect
+Security,AWS,9,Innovation,Freelancer
+DevOps,Illustrator,7,Community,Project Manager
+Research,React,2,Mentoring,Security Consultant
+Security,C++,9,Research,Trainer
+Security,Docker,3,Mentoring,Research Analyst
+Security,C++,3,Innovation,Freelancer
+Management,Docker,2,Entrepreneurship,Research Analyst
+Software,Terraform,2,Community,Architect
+Software,Kubernetes,3,Community,Security Consultant

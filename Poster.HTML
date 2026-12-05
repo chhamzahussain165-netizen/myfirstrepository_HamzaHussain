@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Path Recommendation System - Academic Poster</title>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;600&family=Montserrat:wght@700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      background: linear-gradient(145deg, #0a0e17 0%, #03050a 100%);
+      color: #e8f4ff;
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Neural network background particles */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(0, 243, 255, 0.08) 0%, transparent 25%),
+        radial-gradient(circle at 90% 70%, rgba(255, 215, 0, 0.07) 0%, transparent 30%);
+      z-index: -3;
+    }
+
+    .neural-network {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: 
+        radial-gradient(circle at 30% 40%, rgba(0, 243, 255, 0.05) 0%, transparent 35%),
+        radial-gradient(circle at 75% 65%, rgba(255, 215, 0, 0.04) 0%, transparent 40%);
+      z-index: -2;
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .neural-network svg {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      opacity: 0.35;
+    }
+    /* Human silhouette with circuits */
+    .brain-silhouette {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%) scale(0.45);
+      opacity: 0.12;
+      z-index: -1;
+      filter: drop-shadow(0 0 25px rgba(0, 243, 255, 0.6));
+    }
+
+    /* Poster container */
+    .poster {
+      width: 1080px; /* A1 approx at 72dpi for screen preview */
+      background: rgba(10, 15, 25, 0.85);
+      border-radius: 24px;
+      box-shadow: 
+        0 0 45px rgba(0, 243, 255, 0.35),
+        0 0 60px rgba(255, 215, 0, 0.25),
+        inset 0 0 30px rgba(0, 20, 40, 0.9);
+      position: relative;
+      overflow: hidden;
+      padding: 60px 70px 70px;
+      border: 1px solid rgba(0, 243, 255, 0.15);
+      backdrop-filter: blur(12px);
+    }
+
+    .poster::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 100%;
+      background: linear-gradient(transparent, rgba(3, 5, 10, 0.7) 70%, transparent);
+      z-index: -1;
+    }
+
+    /* Title styling */
+    .title-container {
+      text-align: center;
+      position: relative;
+      margin-bottom: 50px;
+      z-index: 2;
+    }
+
+    .radial-glow {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 900px; height: 400px;
+      background: radial-gradient(circle, rgba(15, 35, 70, 0.9) 0%, transparent 70%);
+      z-index: -1;      filter: blur(60px);
+    }
+
+    h1 {
+      font-family: 'Exo 2', sans-serif;
+      font-size: 84px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      background: linear-gradient(to right, #e8f4ff, #a0c8ff, #00f3ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 
+        0 0 25px rgba(0, 243, 255, 0.6),
+        0 0 45px rgba(255, 215, 0, 0.4);
+      margin-bottom: 18px;
+      line-height: 1.05;
+    }
+
+    .subtitle {
+      font-family: 'Exo 2', sans-serif;
+      font-size: 36px;
+      font-weight: 600;
+      color: #a0c8ff;
+      letter-spacing: 2px;
+      margin-top: 10px;
+      text-shadow: 0 0 20px rgba(0, 243, 255, 0.4);
+    }
+
+    /* Section styling */
+    .section {
+      background: rgba(18, 28, 45, 0.75);
+      border-radius: 20px;
+      padding: 32px;
+      margin: 35px 0;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.4),
+        inset 0 0 15px rgba(0, 30, 60, 0.6);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(to right, transparent, #00f3ff, #ffd700, transparent);
+    }
+    .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      background: linear-gradient(to right, #ffd700, #00f3ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 22px;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 8px; height: 32px;
+      background: linear-gradient(to bottom, #00f3ff, #ffd700);
+      border-radius: 4px;
+    }
+
+    .section-content {
+      font-size: 19px;
+      line-height: 1.65;
+      color: #d4e4ff;
+    }
+
+    /* Core concepts grid */
+    .concepts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      margin-top: 15px;
+    }
+
+    .concept-card {
+      background: rgba(25, 40, 70, 0.6);
+      border-radius: 16px;
+      padding: 24px 20px;
+      text-align: center;
+      border: 1px solid rgba(0, 243, 255, 0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .concept-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(0, 243, 255, 0.4);    }
+
+    .concept-icon {
+      font-size: 32px;
+      margin-bottom: 16px;
+      background: linear-gradient(to right, #00f3ff, #ffd700);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .concept-title {
+      font-weight: 600;
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .concept-desc {
+      font-size: 16px;
+      color: #b0c8e8;
+      line-height: 1.5;
+    }
+
+    /* How it works flow */
+    .workflow {
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+      margin-top: 20px;
+      padding: 0 15px;
+    }
+
+    .workflow::before {
+      content: "";
+      position: absolute;
+      top: 45px; left: 5%; right: 5%;
+      height: 3px;
+      background: linear-gradient(to right, transparent, #00f3ff, #ffd700, transparent);
+      z-index: 1;
+    }
+
+    .step {
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      width: 16%;
+    }
+
+    .step-number {      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: rgba(0, 30, 60, 0.8);
+      border: 2px solid #00f3ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 20px;
+      margin: 0 auto 16px;
+      color: #00f3ff;
+      box-shadow: 0 0 15px rgba(0, 243, 255, 0.5);
+    }
+
+    .step-title {
+      font-weight: 600;
+      font-size: 17px;
+      min-height: 40px;
+    }
+
+    .step-desc {
+      font-size: 15px;
+      color: #a0b8d8;
+      margin-top: 8px;
+    }
+
+    /* Applications grid */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 15px;
+    }
+
+    .app-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(30, 50, 90, 0.4);
+    }
+
+    .app-icon {
+      font-size: 26px;
+      min-width: 30px;
+      background: linear-gradient(to bottom, #00f3ff, #00a8cc);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;    }
+
+    .app-text {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    /* Glowing separator */
+    .separator {
+      height: 2px;
+      background: linear-gradient(to right, transparent, #00f3ff, #ffd700, transparent);
+      margin: 35px 0;
+      border-radius: 1px;
+      position: relative;
+    }
+
+    .separator::after {
+      content: "";
+      position: absolute;
+      top: -5px; left: 0; right: 0; bottom: -5px;
+      background: linear-gradient(to right, transparent, rgba(0, 243, 255, 0.2), transparent);
+      border-radius: 3px;
+      filter: blur(8px);
+    }
+
+    /* Floating particles */
+    .particle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(0, 243, 255, 0.6);
+      pointer-events: none;
+      animation: float 15s infinite linear;
+      opacity: 0.7;
+      z-index: -1;
+    }
+
+    @keyframes float {
+      0% { transform: translate(0, 0) scale(0.8); opacity: 0.2; }
+      50% { opacity: 0.8; }
+      100% { transform: translate(var(--tx), var(--ty)) scale(1.2); opacity: 0; }
+    }
+
+    @media (max-width: 1150px) {
+      .poster { width: 95%; padding: 40px; }
+      h1 { font-size: 64px; }
+      .subtitle { font-size: 28px; }
+      .concepts-grid { grid-template-columns: repeat(2, 1fr); }
+      .apps-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style></head>
+<body>
+  <!-- Floating particles -->
+  <script>
+    for (let i = 0; i < 25; i++) {
+      const p = document.createElement('div');
+      p.className = 'particle';
+      p.style.width = `${Math.random() * 8 + 3}px`;
+      p.style.height = p.style.width;
+      p.style.left = `${Math.random() * 100}%`;
+      p.style.top = `${Math.random() * 100}%`;
+      p.style.setProperty('--tx', `${Math.random() * 200 - 100}px`);
+      p.style.setProperty('--ty', `${Math.random() * 200 - 100}px`);
+      p.style.animationDelay = `${Math.random() * 15}s`;
+      document.body.appendChild(p);
+    }
+  </script>
+
+  <!-- Neural network visualization -->
+  <div class="neural-network">
+    <svg viewBox="0 0 1000 1200" preserveAspectRatio="none">
+      <g stroke="rgba(0,243,255,0.25)" stroke-width="1.5" fill="none">
+        <!-- Generated neural connections -->
+        <path d="M200,300 Q400,200 600,300 T1000,300" opacity="0.6"/>
+        <path d="M150,500 Q350,400 550,500 T950,500" opacity="0.5"/>
+        <path d="M250,700 Q450,600 650,700 T1050,700" opacity="0.45"/>
+        <path d="M180,900 Q380,800 580,900 T980,900" opacity="0.55"/>
+        <!-- Nodes -->
+        <circle cx="200" cy="300" r="3" fill="#00f3ff"/>
+        <circle cx="400" cy="250" r="4" fill="#ffd700"/>
+        <circle cx="600" cy="300" r="3" fill="#00f3ff"/>
+        <circle cx="800" cy="280" r="3.5" fill="#00f3ff"/>
+        <circle cx="150" cy="500" r="3" fill="#00f3ff"/>
+        <circle cx="350" cy="450" r="4" fill="#ffd700"/>
+        <circle cx="550" cy="500" r="3" fill="#00f3ff"/>
+        <circle cx="250" cy="700" r="3.5" fill="#00f3ff"/>
+        <circle cx="450" cy="650" r="4.5" fill="#ffd700"/>
+        <circle cx="650" cy="700" r="3" fill="#00f3ff"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Brain silhouette with circuits -->
+  <div class="brain-silhouette">
+    <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+      <path d="M200 50 C230 80, 250 120, 260 160 C270 200, 265 240, 250 280 C265 320, 270 360, 260 400 C250 440, 230 470, 200 490 C170 470, 150 440, 140 400 C130 360, 135 320, 150 280 C135 240, 130 200, 140 160 C150 120, 170 80, 200 50" fill="none" stroke="url(#circuit)" stroke-width="2.5"/>
+      <defs>
+        <linearGradient id="circuit" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#00f3ff"/>
+          <stop offset="100%" stop-color="#ffd700"/>        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <!-- Main poster -->
+  <div class="poster">
+    <div class="title-container">
+      <div class="radial-glow"></div>
+      <h1>CAREER PATH RECOMMENDATION SYSTEM</h1>
+      <div class="subtitle">AI-Based Intelligent Career Guidance Platform</div>
+    </div>
+
+    <div class="separator"></div>
+
+    <div class="section">
+      <h2 class="section-title">Objectives</h2>
+      <div class="section-content">
+        Career Path Recommendation System is an AI-powered platform designed to help students choose the most suitable career path based on their interests, skills, and academic performance. The system intelligently analyzes user input and generates personalized career recommendations aligned with future growth opportunities and industry demands.
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Core Concepts</h2>
+      <div class="concepts-grid">
+        <div class="concept-card">
+          <div class="concept-icon">🎯</div>
+          <div class="concept-title">Interest Analysis</div>
+          <div class="concept-desc">Identifies user interests through structured questions and preference selection.</div>
+        </div>
+        <div class="concept-card">
+          <div class="concept-icon">⚡</div>
+          <div class="concept-title">Skill Assessment</div>
+          <div class="concept-desc">Evaluates strengths and abilities to determine suitable career domains.</div>
+        </div>
+        <div class="concept-card">
+          <div class="concept-icon">📊</div>
+          <div class="concept-title">Academic Evaluation</div>
+          <div class="concept-desc">Analyzes selected subjects and grades to refine career suggestions.</div>
+        </div>
+        <div class="concept-card">
+          <div class="concept-icon">🧠</div>
+          <div class="concept-title">AI Matching Algorithm</div>
+          <div class="concept-desc">Compares user profile with an intelligent career database to generate accurate recommendations.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">How It Works</h2>      <div class="workflow">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-title">Select Subjects</div>
+          <div class="step-desc">User selects academic subjects</div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-title">Enter Grades</div>
+          <div class="step-desc">System asks for grades (A, B, C etc.)</div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-title">Interest Quiz</div>
+          <div class="step-desc">User answers interest-based questions</div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-title">AI Processing</div>
+          <div class="step-desc">AI processes and evaluates data</div>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <div class="step-title">Career Output</div>
+          <div class="step-desc">Generates best-fit career recommendations</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Applications</h2>
+      <div class="apps-grid">
+        <div class="app-item">
+          <div class="app-icon">🎓</div>
+          <div class="app-text">Student Career Guidance</div>
+        </div>
+        <div class="app-item">
+          <div class="app-icon">🏛️</div>
+          <div class="app-text">University & Degree Selection</div>
+        </div>
+        <div class="app-item">
+          <div class="app-icon">⚡</div>
+          <div class="app-text">Skill-Based Career Matching</div>
+        </div>
+        <div class="app-item">
+          <div class="app-icon">📈</div>
+          <div class="app-text">Academic Planning Support</div>
+        </div>
+        <div class="app-item">
+          <div class="app-icon">🚀</div>          <div class="app-text">Long-Term Professional Development</div>
+        </div>
+        <div class="app-item">
+          <div class="app-icon">💡</div>
+          <div class="app-text">Industry Demand Forecasting</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Subtle animation for section entrance
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach((section, index) => {
+        section.style.opacity = '0';
+        section.style.transform = 'translateY(20px)';
+        setTimeout(() => {
+          section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+          section.style.opacity = '1';
+          section.style.transform = 'translateY(0)';
+        }, 300 + index * 150);
+      });
+    });
+  </script>
+</body>
+</html>
