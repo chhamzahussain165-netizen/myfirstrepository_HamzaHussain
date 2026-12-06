@@ -37,7 +37,7 @@ def run():
     # rule-based recommendation
     recommendation = _recommend_stream(grades)
     print(f"\nBased on your grades, recommended stream: {recommendation}")
-    print(f"(Domain of interest was: {domain}")
+    print(f"(Domain of interest was: {domain})")
 
 
 def _recommend_stream(grades):
