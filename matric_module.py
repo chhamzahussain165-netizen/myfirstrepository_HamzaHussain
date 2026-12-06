@@ -51,7 +51,8 @@ def _recommend_stream(grades):
         return "Pre-Engineering"
     if num["Computer"] >= 75 and num["Mathematics"] >= 75:
         return "ICS"
-    if num["English"] >= 70 and num["Civics"]:  # note: Civics not a subject here, use fallback
+    # Matric inputs do not include Civics, so use English strength for FA.
+    if num["English"] >= max(num.values()):
         return "FA"
     # fallback commerce if business-friendly grades
     if num["English"] >= 70 and num["Mathematics"] >= 65:
